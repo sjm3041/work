@@ -1,0 +1,325 @@
+﻿:START_ID,:END_ID,:TYPE,description,derivationPath
+SI_c,FORMULA_EinsteinMassEnergy,APPEARS_IN,"Speed of light is the conversion factor between mass and energy",E=mc^2
+SI_c,FORMULA_LorentzFactor,APPEARS_IN,"Lorentz factor depends on v/c",gamma = 1/sqrt(1-v^2/c^2)
+SI_c,FORMULA_LorentzTransform,APPEARS_IN,"c is invariant in Lorentz transformations",t' = gamma(t - vx/c^2)
+SI_c,FORMULA_RelativisticEnergyMomentum,APPEARS_IN,"Relativistic energy-momentum relation",E^2 = (pc)^2 + (mc^2)^2
+SI_c,FORMULA_RelativisticMomentum,APPEARS_IN,"Momentum formula requires c",p = gamma*m*v
+SI_c,FORMULA_TimeDilation,APPEARS_IN,"Time dilation uses c",Δt' = γΔt
+SI_c,FORMULA_LengthContraction,APPEARS_IN,"Length contraction uses c",L' = L/γ
+SI_c,FORMULA_EFE,APPEARS_IN,"Field equations use c in coupling constant",G_μν + Λg_μν = (8πG/c⁴)T_μν
+SI_c,FORMULA_Schwarzschild,APPEARS_IN,"Metric uses c in terms",ds² = -(1-2GM/(rc²))c²dt² + ...
+SI_c,FORMULA_SchwarzschildRadius,APPEARS_IN,"Schwarzschild radius",r_s = 2GM/c²
+SI_c,FORMULA_GravitationalRedshift,APPEARS_IN,"Gravitational redshift",z = GM/(Rc²)
+SI_c,FORMULA_PhotonEnergy,APPEARS_IN,"Photon energy",E = hc/λ
+SI_c,FORMULA_ComptonScattering,APPEARS_IN,"Compton shift formula",λ' - λ = h/(m_e·c)·(1-cosθ)
+SI_c,FORMULA_RefractiveIndex,APPEARS_IN,"Refractive index uses c",n = c/v
+SI_c,FORMULA_WaveFreq,APPEARS_IN,"Wave speed relation for EM waves",v = fλ (where v = c in vacuum)
+SI_c,FORMULA_PlanckLaw,APPEARS_IN,"Planck's law uses c",u(ν,T) = 8πhν³/(c³(e^(hν/kT)-1))
+SI_c,FORMULA_RayleighJeans,APPEARS_IN,"Rayleigh-Jeans uses c",u(ν,T) = 8πν²kT/c³
+SI_c,FORMULA_StefanBoltzmann,APPEARS_IN,"Stefan-Boltzmann law constant uses c",j* = σT⁴
+SI_c,FORMULA_Friedmann1,APPEARS_IN,"Friedmann equation uses c",H² = (8πG/3)ρ - kc²/a² + Λc²/3
+SI_c,FORMULA_Friedmann2,APPEARS_IN,"Acceleration equation uses c",ä/a = -(4πG/3)(ρ+3p/c²) + Λc²/3
+SI_c,FORMULA_RedshiftParameter,APPEARS_IN,"Redshift uses c indirectly via cosmology",1+z = a(t₀)/a(t)
+SI_c,FORMULA_StefanBoltzmannConstDef,APPEARS_IN,"σ formula contains c",σ = 2π⁵k⁴/(15h³c²)
+SI_c,FORMULA_C1RadiationConst,APPEARS_IN,"c₁ formula contains c",c₁ = 2πhc²
+SI_c,FORMULA_DopplerEffect,APPEARS_IN,"Relativistic Doppler uses c",f_obs/f_src = sqrt((1-β)/(1+β))
+SI_c,FORMULA_AlphaDef,APPEARS_IN,"α definition uses c",α = e²/(4πε₀ħc)
+SI_c,FORMULA_RydbergConstantDef,APPEARS_IN,"Rydberg constant formula uses c",R_∞ = m_e·e⁴/(8ε₀²h³c)
+SI_c,FORMULA_RydbergConstantAlpha,APPEARS_IN,"Rydberg from α uses c",R_∞ = α²m_e·c/(2h)
+SI_c,FORMULA_RydbergEnergyDef,APPEARS_IN,"R_y from R∞ uses c",R_y = hcR_∞
+SI_c,FORMULA_RydbergEnergyAlpha,APPEARS_IN,"R_y from α uses c",R_y = ½α²m_e·c²
+SI_c,FORMULA_ComptonWavelengthDef,APPEARS_IN,"λ_C uses c",λ_C = h/(m_e·c)
+SI_c,FORMULA_ClassicalElectronRadius,APPEARS_IN,"r_e uses c",r_e = e²/(4πε₀m_e·c²)
+SI_c,FORMULA_PlanckLengthDef,APPEARS_IN,"Planck length uses c",l_P = √(ħG/c³)
+SI_c,FORMULA_PlanckTimeDef,APPEARS_IN,"Planck time uses c",t_P = √(ħG/c⁵)
+SI_c,FORMULA_PlanckMassDef,APPEARS_IN,"Planck mass uses c",m_P = √(ħc/G)
+SI_c,FORMULA_PlanckEnergyDef,APPEARS_IN,"Planck energy uses c",E_P = √(ħc⁵/G)
+SI_c,FORMULA_PlanckTempDef,APPEARS_IN,"Planck temperature uses c",T_P = m_P·c²/k
+SI_c,FORMULA_PhotonMomentum,APPEARS_IN,"Photon momentum uses c",p = h/λ = E/c
+SI_c,FORMULA_DiracEquation,APPEARS_IN,"Dirac equation uses c implicitly via ħc",(iγᵘ∂ᵘ - m/ħ)ψ = 0
+SI_h,FORMULA_PhotonEnergy,APPEARS_IN,"Planck's relation",E = hf
+SI_h,FORMULA_deBroglie,APPEARS_IN,"de Broglie wavelength",λ = h/p
+SI_h,FORMULA_ComptonScattering,APPEARS_IN,"Compton shift uses h",λ' - λ = h/(m_e·c)(1-cosθ)
+SI_h,FORMULA_HeisenbergPosition,APPEARS_IN,"Uncertainty principle uses h via ħ",ΔxΔp ≥ ħ/2
+SI_h,FORMULA_HeisenbergEnergy,APPEARS_IN,"Energy-time uncertainty uses ħ",ΔEΔt ≥ ħ/2
+SI_h,FORMULA_PlanckLaw,APPEARS_IN,"Planck's law uses h",u(ν,T) = 8πhν³/(c³·(e^(hν/kT)-1))
+SI_h,FORMULA_EinsteinRelation,APPEARS_IN,"Photoelectric effect uses h",hf = φ + E_k,max
+SI_h,FORMULA_StefanBoltzmannConstDef,APPEARS_IN,"σ derivation uses h",σ = 2π⁵k⁴/(15h³c²)
+SI_h,FORMULA_C1RadiationConst,APPEARS_IN,"c₁ ≡ 2πhc²",c₁ = 2πhc²
+SI_h,FORMULA_C2RadiationConst,APPEARS_IN,"c₂ = hc/k",c₂ = hc/k
+SI_h,FORMULA_JosephsonConstDef,APPEARS_IN,"Josephson constant",K_J = 2e/h
+SI_h,FORMULA_vonKlitzingConstDef,APPEARS_IN,"von Klitzing constant",R_K = h/e²
+SI_h,FORMULA_PhotonMomentum,APPEARS_IN,"Photon momentum",p = h/λ
+SI_h,FORMULA_Commutation,APPEARS_IN,"Canonical commutation uses ħ",[x̂,p̂]=iħ
+SI_h,FORMULA_BohrMagnetonDef,APPEARS_IN,"Bohr magneton uses ħ",μ_B = eħ/(2m_e)
+SI_h,FORMULA_NuclearMagnetonDef,APPEARS_IN,"Nuclear magneton uses ħ",μ_N = eħ/(2m_p)
+SI_h,FORMULA_SchrodingerTD,APPEARS_IN,"TDSE uses ħ",iħ∂ψ/∂t = -ħ²/(2m)∇²ψ+Vψ
+SI_h,FORMULA_SchrodingerTI,APPEARS_IN,"TISE uses ħ",-ħ²/(2m)∇²ψ+Vψ = Eψ
+SI_h,FORMULA_HartreeEnergyDef,APPEARS_IN,"Hartree energy",E_h = α²m_e·c²
+SI_h,FORMULA_QuantumHarmonicOscillator,APPEARS_IN,"QHO uses ħ",E_n = ħω(n+½)
+SI_h,FORMULA_BohrOrbit,APPEARS_IN,"Bohr quantization",mvr = nħ
+SI_h,FORMULA_BohrRadiusDef,APPEARS_IN,"Bohr radius uses ħ",a₀ = 4πε₀ħ²/(m_e·e²)
+SI_h,FORMULA_RydbergConstantDef,APPEARS_IN,"Rydberg constant uses h",R_∞ = m_e·e⁴/(8ε₀²h³c)
+SI_h,FORMULA_AlphaDef,APPEARS_IN,"α definition uses ħ",α = e²/(4πε₀ħc)
+SI_h,FORMULA_PlanckMassDef,APPEARS_IN,"Planck mass uses ħ",m_P = √(ħc/G)
+SI_h,FORMULA_PlanckLengthDef,APPEARS_IN,"Planck length uses ħ",l_P = √(ħG/c³)
+SI_h,FORMULA_PlanckTimeDef,APPEARS_IN,"Planck time uses ħ",t_P = √(ħG/c⁵)
+SI_h,FORMULA_PlanckEnergyDef,APPEARS_IN,"Planck energy uses ħ",E_P = √(ħc⁵/G)
+SI_h,FORMULA_PlanckTempDef,APPEARS_IN,"Planck temperature uses h",T_P = m_P·c²/k
+SI_h,FORMULA_DiracEquation,APPEARS_IN,"Dirac equation uses h",(iγᵘ∂ᵘ - m/ħ)ψ = 0
+SI_h,FORMULA_Ritz,APPEARS_IN,"Ritz combination uses h via R∞",1/λ = R∞(1/n²-1/m²)
+SI_e,FORMULA_Coulomb,APPEARS_IN,"Coulomb's law uses e",F = q₁q₂/(4πε₀r²)
+SI_e,FORMULA_Lorentz,APPEARS_IN,"Lorentz force involves e",F = q(E+v×B)
+SI_e,FORMULA_Ohm,APPEARS_IN,"Ohm's law involves charge flow",V = IR
+SI_e,FORMULA_AlphaDef,APPEARS_IN,"α defined using e²",α = e²/(4πε₀ħc)
+SI_e,FORMULA_JosephsonConstDef,APPEARS_IN,"Josephson constant uses e",K_J = 2e/h
+SI_e,FORMULA_vonKlitzingConstDef,APPEARS_IN,"von Klitzing constant uses e",R_K = h/e²
+SI_e,FORMULA_BohrMagnetonDef,APPEARS_IN,"Bohr magneton uses e",μ_B = eħ/(2m_e)
+SI_e,FORMULA_NuclearMagnetonDef,APPEARS_IN,"Nuclear magneton uses e",μ_N = eħ/(2m_p)
+SI_e,FORMULA_BohrRadiusDef,APPEARS_IN,"Bohr radius uses e²",a₀ = 4πε₀ħ²/(m_e·e²)
+SI_e,FORMULA_RydbergConstantDef,APPEARS_IN,"Rydberg uses e⁴",R_∞ = m_e·e⁴/(8ε₀²h³c)
+SI_e,FORMULA_ClassicalElectronRadius,APPEARS_IN,"Classical radius uses e²",r_e = e²/(4πε₀m_e·c²)
+SI_e,FORMULA_GaussLaw,APPEARS_IN,"Gauss's law: charge density source",∇·E = ρ/ε₀
+SI_e,FORMULA_FaradayConstantDef,APPEARS_IN,"Faraday constant uses e",F = N_A·e
+SI_e,FORMULA_ElectricFieldEnergyDensity,APPEARS_IN,"Field energy involves charge via E",u = ½ε₀E²
+SI_k,FORMULA_IdealGasMolecular,APPEARS_IN,"Ideal gas law molecular form",PV = NkT
+SI_k,FORMULA_BoltzmannEntropy,APPEARS_IN,"Boltzmann's entropy formula",S = k·lnΩ
+SI_k,FORMULA_RMSSpeed,APPEARS_IN,"RMS speed uses k",v_rms = √(3kT/m)
+SI_k,FORMULA_InternalEnergyMonatomic,APPEARS_IN,"Internal energy uses k",U = ³/₂NkT
+SI_k,FORMULA_MaxwellBoltzmann,APPEARS_IN,"Maxwell-Boltzmann uses k",f(v) = (m/(2πkT))^(3/2)·4πv²·exp(-mv²/(2kT))
+SI_k,FORMULA_StefanBoltzmann,APPEARS_IN,"Stefan-Boltzmann uses k via σ",j* = σT⁴
+SI_k,FORMULA_WienDisplacement,APPEARS_IN,"Wien displacement uses k",λ_maxT = b
+SI_k,FORMULA_PlanckLaw,APPEARS_IN,"Planck's law uses k",u(ν,T) = 8πhν³/(c³·(e^(hν/kT)-1))
+SI_k,FORMULA_RayleighJeans,APPEARS_IN,"Rayleigh-Jeans uses k",u(ν,T) = 8πν²kT/c³
+SI_k,FORMULA_SpecificHeat,APPEARS_IN,"Specific heat uses thermal energy",Q = mcΔT
+SI_k,FORMULA_PlanckTempDef,APPEARS_IN,"Planck temperature uses k",T_P = m_P·c²/k
+SI_k,FORMULA_StefanBoltzmannConstDef,APPEARS_IN,"σ uses k⁴",σ = 2π⁵k⁴/(15h³c²)
+SI_k,FORMULA_MolarGasConstantDef,APPEARS_IN,"R = N_A·k",R = N_A·k
+SI_k,FORMULA_C2RadiationConst,APPEARS_IN,"c₂ = hc/k",c₂ = hc/k
+SI_k,FORMULA_SahaEquation,APPEARS_IN,"Saha equation uses k","Saha equation uses kT in Boltzmann factor"
+SI_k,FORMULA_GibbsFreeEnergy,APPEARS_IN,"Gibbs free energy uses T",G = H - TS
+SI_NA,FORMULA_MolarGasConstantDef,APPEARS_IN,"R = N_A·k",R = N_A·k
+SI_NA,FORMULA_FaradayConstantDef,APPEARS_IN,"F = N_A·e",F = N_A·e
+SI_NA,FORMULA_IdealGas,APPEARS_IN,"Ideal gas law uses N_A via R",PV = nRT
+CONST_hbar,FORMULA_SchrodingerTD,APPEARS_IN,"TDSE uses ħ",iħ∂ψ/∂t = -ħ²/(2m)∇²ψ+Vψ
+CONST_hbar,FORMULA_SchrodingerTI,APPEARS_IN,"TISE uses ħ",-ħ²/(2m)∇²ψ+Vψ = Eψ
+CONST_hbar,FORMULA_HeisenbergPosition,APPEARS_IN,"Uncertainty uses ħ",ΔxΔp ≥ ħ/2
+CONST_hbar,FORMULA_HeisenbergEnergy,APPEARS_IN,"Energy-time uses ħ",ΔEΔt ≥ ħ/2
+CONST_hbar,FORMULA_Commutation,APPEARS_IN,"Commutation uses ħ",[x̂,p̂] = iħ
+CONST_hbar,FORMULA_QuantumHarmonicOscillator,APPEARS_IN,"QHO uses ħ",E_n = ħω(n+½)
+CONST_hbar,FORMULA_AlphaDef,APPEARS_IN,"α uses ħ",α = e²/(4πε₀ħc)
+CONST_hbar,FORMULA_BohrRadiusDef,APPEARS_IN,"a₀ uses ħ",a₀ = 4πε₀ħ²/(m_e·e²)
+CONST_hbar,FORMULA_PlanckMassDef,APPEARS_IN,"m_P uses ħ",m_P = √(ħc/G)
+CONST_hbar,FORMULA_PlanckLengthDef,APPEARS_IN,"l_P uses ħ",l_P = √(ħG/c³)
+CONST_hbar,FORMULA_PlanckTimeDef,APPEARS_IN,"t_P uses ħ",t_P = √(ħG/c⁵)
+CONST_hbar,FORMULA_DiracEquation,APPEARS_IN,"Dirac equation uses ħ",(iγᵘ∂ᵘ - m/ħ)ψ = 0
+CONST_hbar,FORMULA_BohrMagnetonDef,APPEARS_IN,"μ_B uses ħ",μ_B = eħ/(2m_e)
+CONST_hbar,FORMULA_NuclearMagnetonDef,APPEARS_IN,"μ_N uses ħ",μ_N = eħ/(2m_p)
+CONST_hbar,FORMULA_BohrOrbit,APPEARS_IN,"Bohr quantization uses ħ",mvr = nħ
+CONST_hbar,FORMULA_ComptonWavelengthReduced,APPEARS_IN,"Reduced Compton wavelength",ƛ_C = ħ/(m_e·c)
+CONST_G,FORMULA_Gravity,APPEARS_IN,"Newton's law of universal gravitation",F = -Gm₁m₂/r²
+CONST_G,FORMULA_Potential_gravity,APPEARS_IN,"Gravitational potential energy",U = -GMm/r
+CONST_G,FORMULA_EFE,APPEARS_IN,"Einstein field equations use G in coupling",G_μν + Λg_μν = (8πG/c⁴)T_μν
+CONST_G,FORMULA_Schwarzschild,APPEARS_IN,"Schwarzschild metric uses G",ds² = -(1-2GM/(rc²))c²dt² + ...
+CONST_G,FORMULA_SchwarzschildRadius,APPEARS_IN,"Schwarzschild radius uses G",r_s = 2GM/c²
+CONST_G,FORMULA_GravitationalRedshift,APPEARS_IN,"Gravitational redshift uses G",z = GM/(Rc²)
+CONST_G,FORMULA_Friedmann1,APPEARS_IN,"First Friedmann equation uses G",H² = (8πG/3)ρ - kc²/a² + Λc²/3
+CONST_G,FORMULA_Friedmann2,APPEARS_IN,"Second Friedmann equation uses G",ä/a = -(4πG/3)(ρ+3p/c²) + Λc²/3
+CONST_G,FORMULA_CriticalDensity,APPEARS_IN,"Critical density uses G",ρ_crit = 3H₀²/(8πG)
+CONST_G,FORMULA_Kepler3,APPEARS_IN,"Kepler's third law uses G",T² = 4π²a³/(GM)
+CONST_G,FORMULA_PlanckMassDef,APPEARS_IN,"Planck mass uses G",m_P = √(ħc/G)
+CONST_G,FORMULA_PlanckLengthDef,APPEARS_IN,"Planck length uses G",l_P = √(ħG/c³)
+CONST_G,FORMULA_PlanckTimeDef,APPEARS_IN,"Planck time uses G",t_P = √(ħG/c⁵)
+CONST_G,FORMULA_PlanckEnergyDef,APPEARS_IN,"Planck energy uses G",E_P = √(ħc⁵/G)
+CONST_G,FORMULA_GravitationalRedshift,APPEARS_IN,"Gravitational redshift formula",z = GM/(Rc²)
+CONST_alpha,FORMULA_AlphaDef,DEFINED_BY,"α defined by fundamental constants",α = e²/(4πε₀ħc)
+CONST_alpha,FORMULA_BohrRadiusAlpha,APPEARS_IN,"a₀ = ħ/(αm_e·c)",a₀ = ħ/(αm_e·c)
+CONST_alpha,FORMULA_RydbergConstantAlpha,APPEARS_IN,"R∞ = α²m_e·c/(2h)",R_∞ = α²m_e·c/(2h)
+CONST_alpha,FORMULA_RydbergEnergyAlpha,APPEARS_IN,"R_y = ½α²m_e·c²",R_y = ½α²m_e·c²
+CONST_alpha,FORMULA_HartreeEnergyDef,APPEARS_IN,"E_h = α²m_e·c²",E_h = α²m_e·c²
+CONST_alpha,FORMULA_HydrogenEnergy,APPEARS_IN,"Hydrogen levels use α²",E_n = -α²m_e·c²/(2n²)
+CONST_alpha,FORMULA_ComptonWavelengthReduced,APPEARS_IN,"ƛ_C = a₀·α",ƛ_C = a₀α
+CONST_alpha,FORMULA_ClassicalElectronRadius,APPEARS_IN,"r_e = α²a₀",r_e = α²a₀
+CONST_eps0,FORMULA_Coulomb,APPEARS_IN,"Coulomb's law uses ε₀",F = q₁q₂/(4πε₀r²)
+CONST_eps0,FORMULA_GaussLaw,APPEARS_IN,"Gauss's law uses ε₀",∇·E = ρ/ε₀
+CONST_eps0,FORMULA_AmpereMaxwell,APPEARS_IN,"Ampère-Maxwell uses ε₀",∇×B = μ₀J+μ₀ε₀∂E/∂t
+CONST_eps0,FORMULA_AlphaDef,APPEARS_IN,"α definition uses ε₀",α = e²/(4πε₀ħc)
+CONST_eps0,FORMULA_ElectricFieldEnergyDensity,APPEARS_IN,"Electric field energy uses ε₀",u = ½ε₀E²
+CONST_eps0,FORMULA_BohrRadiusDef,APPEARS_IN,"a₀ uses ε₀",a₀ = 4πε₀ħ²/(m_e·e²)
+CONST_eps0,FORMULA_RydbergConstantDef,APPEARS_IN,"R∞ uses ε₀²",R_∞ = m_e·e⁴/(8ε₀²h³c)
+CONST_eps0,FORMULA_ClassicalElectronRadius,APPEARS_IN,"r_e uses ε₀",r_e = e²/(4πε₀m_e·c²)
+CONST_mu0,FORMULA_AmpereMaxwell,APPEARS_IN,"Ampère-Maxwell uses μ₀",∇×B = μ₀J+μ₀ε₀∂E/∂t
+CONST_mu0,FORMULA_MagneticFieldEnergyDensity,APPEARS_IN,"Magnetic energy uses μ₀",u = ½B²/μ₀
+CONST_mu0,FORMULA_PoyntingVector,APPEARS_IN,"Poynting vector uses μ₀",S = E×B/μ₀
+CONST_me,FORMULA_BohrRadiusDef,APPEARS_IN,"a₀ uses m_e",a₀ = 4πε₀ħ²/(m_e·e²)
+CONST_me,FORMULA_RydbergConstantDef,APPEARS_IN,"R∞ uses m_e",R_∞ = m_e·e⁴/(8ε₀²h³c)
+CONST_me,FORMULA_ComptonWavelengthDef,APPEARS_IN,"λ_C uses m_e",λ_C = h/(m_e·c)
+CONST_me,FORMULA_ClassicalElectronRadius,APPEARS_IN,"r_e uses m_e",r_e = e²/(4πε₀m_e·c²)
+CONST_me,FORMULA_BohrMagnetonDef,APPEARS_IN,"μ_B uses m_e",μ_B = eħ/(2m_e)
+CONST_me,FORMULA_RydbergEnergyAlpha,APPEARS_IN,"R_y uses m_e",R_y = ½α²m_e·c²
+CONST_me,FORMULA_ComptonScattering,APPEARS_IN,"Compton shift uses m_e",λ'-λ = h/(m_e·c)(1-cosθ)
+CONST_mp,FORMULA_NuclearMagnetonDef,APPEARS_IN,"μ_N uses m_p",μ_N = eħ/(2m_p)
+CONST_Rinf,FORMULA_Ritz,APPEARS_IN,"Ritz combination uses R∞",1/λ = R∞(1/n²-1/m²)
+CONST_Rinf,FORMULA_HydrogenEnergy,APPEARS_IN,"Hydrogen energies from R∞",E_n = -hcR∞/n²
+CONST_Rinf,FORMULA_RydbergEnergyDef,APPEARS_IN,"R_y = hcR∞",R_y = hcR∞
+CONST_Ry,FORMULA_HydrogenEnergy,APPEARS_IN,"Hydrogen energy levels use Ry",E_n = -R_y/n²
+CONST_mW,FORMULA_WeakMassRelation,APPEARS_IN,"W mass in weak angle relation",cosθ_W = m_W/m_Z
+CONST_mZ,FORMULA_WeakMassRelation,APPEARS_IN,"Z mass in weak angle relation",cosθ_W = m_W/m_Z
+CONST_sin2thetaW,FORMULA_WeakMassRelation,DEFINED_BY,"sin²θ_W = 1 - m_W²/m_Z²",sin²θ_W = 1 - m_W²/m_Z²
+CONST_H0,FORMULA_Friedmann1,APPEARS_IN,"H = H₀·E(z) in Friedmann eq",H² = (8πG/3)ρ - kc²/a² + Λc²/3
+CONST_H0,FORMULA_CriticalDensity,APPEARS_IN,"Critical density uses H₀²",ρ_crit = 3H₀²/(8πG)
+CONST_Lambda_CC,FORMULA_Friedmann1,APPEARS_IN,"Λ in Friedmann equation",H² = (8πG/3)ρ - kc²/a² + Λc²/3
+CONST_Lambda_CC,FORMULA_Friedmann2,APPEARS_IN,"Λ in acceleration equation",ä/a = -(4πG/3)(ρ+3p/c²) + Λc²/3
+CONST_Lambda_CC,FORMULA_EFE,APPEARS_IN,"Λ in Einstein field equations",G_μν + Λg_μν = (8πG/c⁴)T_μν
+CONST_pi,FORMULA_Coulomb,APPEARS_IN,"Coulomb law has 4π",F = q₁q₂/(4πε₀r²)
+CONST_pi,FORMULA_SpringPeriod,APPEARS_IN,"Spring period has 2π",T = 2π√(m/k)
+CONST_pi,FORMULA_PendulumPeriod,APPEARS_IN,"Pendulum period has 2π",T = 2π√(L/g)
+CONST_pi,FORMULA_Friedmann1,APPEARS_IN,"Friedmann has (8πG/3)",H² = (8πG/3)ρ - kc²/a² + Λc²/3
+CONST_pi,FORMULA_Geometric,APPEARS_IN,"Appears in all geometric formulas",π = circumference/diameter
+CONST_g0,FORMULA_PendulumPeriod,APPEARS_IN,"Pendulum period uses g",T = 2π√(L/g)
+CONST_g0,FORMULA_Potential_gravity_near,APPEARS_IN,"Near-Eart gravity PE uses g",U = mgh
+CONST_g0,FORMULA_Buoyancy,APPEARS_IN,"Buoyancy uses g",F_b = ρVg
+CONST_pc,CONST_ly,RELATED_TO,"1 pc = 3.26156 ly","pc = 648000/π AU, ly = c·yr"
+CONST_AU,CONST_pc,DEFINES,"Parsec defined as 648000/π AU","pc = 648000·AU/π"
+CONST_gyear,CONST_ly,DEFINES,"Light-year defined from Julian year","ly = c·yr"
+CONST_hbar,SI_h,DERIVED_FROM,"ħ = h/(2π)","\\hbar = h/(2\\pi)"
+CONST_eps0,CONST_alpha,DERIVED_FROM,"ε₀ = e²/(2αħc) in some conventions","\\varepsilon_0 = e^2/(2\\alpha h c)"
+CONST_mu0,SI_c,DERIVED_FROM,"μ₀ = 4π×10⁻⁷ originally, now derived","\\mu_0 = 1/(\\varepsilon_0 c^2)"
+CONST_Z0,CONST_mu0,DERIVED_FROM,"Z₀ = μ₀c","Z_0 = \\mu_0 c"
+CONST_KJ,SI_e,RELATED_TO,"K_J = 2e/h","K_\\text{J} = 2e/h"
+CONST_KJ,SI_h,RELATED_TO,"K_J = 2e/h","K_\\text{J} = 2e/h"
+CONST_RK,SI_h,RELATED_TO,"R_K = h/e²","R_\\text{K} = h/e^2"
+CONST_RK,SI_e,DERIVED_FROM,"R_K = h/e²","R_\\text{K} = h/e^2"
+CONST_Phi0,SI_h,RELATED_TO,"Φ₀ = h/(2e)","\\Phi_0 = h/(2e)"
+CONST_Phi0,SI_e,DERIVED_FROM,"Φ₀ = h/(2e)","\\Phi_0 = h/(2e)"
+CONST_muB,SI_e,DERIVED_FROM,"μ_B = eħ/(2m_e)","\\mu_\\text{B} = e\\hbar/(2m_e)"
+CONST_muB,CONST_hbar,DERIVED_FROM,"μ_B = eħ/(2m_e)","\\mu_\\text{B} = e\\hbar/(2m_e)"
+CONST_muB,CONST_me,RELATED_TO,"μ_B = eħ/(2m_e)","\\mu_\\text{B} = e\\hbar/(2m_e)"
+CONST_muN,SI_e,DERIVED_FROM,"μ_N = eħ/(2m_p)","\\mu_\\text{N} = e\\hbar/(2m_p)"
+CONST_muN,CONST_mp,RELATED_TO,"μ_N = eħ/(2m_p)","\\mu_\\text{N} = e\\hbar/(2m_p)"
+CONST_R,SI_NA,DERIVED_FROM,"R = N_A·k",R = N_Ak
+CONST_R,SI_k,DERIVED_FROM,"R = N_A·k",R = N_Ak
+CONST_F,SI_NA,DERIVED_FROM,"F = N_A·e",F = N_Ae
+CONST_F,SI_e,DERIVED_FROM,"F = N_A·e",F = N_Ae
+CONST_sigma_SB,SI_h,DERIVED_FROM,"σ ∝ k⁴/(h³c²)",\\sigma = \\frac{2\\pi^5k^4}{15h^3c^2}
+CONST_sigma_SB,SI_k,DERIVED_FROM,"σ ∝ k⁴/(h³c²)",\\sigma = \\frac{2\\pi^5k^4}{15h^3c^2}
+CONST_sigma_SB,SI_c,DERIVED_FROM,"σ ∝ k⁴/(h³c²)",\\sigma = \\frac{2\\pi^5k^4}{15h^3c^2}
+CONST_c1,SI_h,DERIVED_FROM,"c₁ = 2πhc²",c_1 = 2\\pi h c^2
+CONST_c1,SI_c,DERIVED_FROM,"c₁ = 2πhc²",c_1 = 2\\pi h c^2
+CONST_c2,SI_h,DERIVED_FROM,"c₂ = hc/k",c_2 = hc/k
+CONST_c2,SI_c,DERIVED_FROM,"c₂ = hc/k",c_2 = hc/k
+CONST_c2,SI_k,DERIVED_FROM,"c₂ = hc/k",c_2 = hc/k
+CONST_b_Wien,SI_h,DERIVED_FROM,"b = hc/(k·x) where x solves equation","b = hc/(k \\cdot x)"
+CONST_b_Wien,SI_c,DERIVED_FROM,"b ∝ hc/k","b = hc/(k \\cdot x)"
+CONST_b_Wien,SI_k,DERIVED_FROM,"b ∝ hc/k","b = hc/(k \\cdot x)"
+CONST_a0,CONST_me,DERIVED_FROM,"a₀ = 4πε₀ħ²/(m_e·e²)","a_0 = \\frac{4\\pi\\varepsilon_0\\hbar^2}{m_e e^2}"
+CONST_a0,CONST_alpha,RELATED_TO,"a₀ = ħ/(αm_e·c)","a_0 = \\frac{\\hbar}{\\alpha m_e c}"
+CONST_Rinf,CONST_me,DERIVED_FROM,"R∞ = m_e·e⁴/(8ε₀²h³c)","R_\\infty = \\frac{m_e e^4}{8\\varepsilon_0^2 h^3 c}"
+CONST_Rinf,CONST_alpha,DERIVED_FROM,"R∞ = α²m_e·c/(2h)","R_\\infty = \\frac{\\alpha^2 m_e c}{2h}"
+CONST_Ry,CONST_Rinf,DERIVED_FROM,"R_y = h·c·R∞","\\text{Ry} = hcR_\\infty"
+CONST_Ry,CONST_alpha,RELATED_TO,"R_y = ½α²m_e·c²","\\text{Ry} = \\frac12 \\alpha^2 m_e c^2"
+CONST_Eh,CONST_Ry,DERIVED_FROM,"E_h = 2·R_y",E_\\text{h} = 2\\,\\text{Ry}
+CONST_lambdaC_e,CONST_me,DERIVED_FROM,"λ_C = h/(m_e·c)","\\lambda_\\text{C} = h/(m_e c)"
+CONST_lambdaC_e,SI_h,DERIVED_FROM,"λ_C = h/(m_e·c)","\\lambda_\\text{C} = h/(m_e c)"
+CONST_re,SI_e,DERIVED_FROM,"r_e = e²/(4πε₀m_e·c²)","r_e = \\frac{e^2}{4\\pi\\varepsilon_0 m_e c^2}"
+CONST_re,CONST_me,DERIVED_FROM,"r_e = e²/(4πε₀m_e·c²)","r_e = \\frac{e^2}{4\\pi\\varepsilon_0 m_e c^2}"
+CONST_re,CONST_a0,RELATED_TO,"r_e = α²a₀","r_e = \\alpha^2 a_0"
+CONST_re,CONST_alpha,DERIVED_FROM,"r_e = α²a₀","r_e = \\alpha^2 a_0"
+CONST_MP_Planck,CONST_hbar,DERIVED_FROM,"m_P = √(ħc/G)","m_\\text{P} = \\sqrt{\\frac{\\hbar c}{G}}"
+CONST_MP_Planck,SI_c,DERIVED_FROM,"m_P = √(ħc/G)","m_\\text{P} = \\sqrt{\\frac{\\hbar c}{G}}"
+CONST_MP_Planck,CONST_G,DERIVED_FROM,"m_P = √(ħc/G)","m_\\text{P} = \\sqrt{\\frac{\\hbar c}{G}}"
+CONST_LP_Planck,CONST_hbar,DERIVED_FROM,"l_P = √(ħG/c³)","l_\\text{P} = \\sqrt{\\frac{\\hbar G}{c^3}}"
+CONST_LP_Planck,CONST_G,DERIVED_FROM,"l_P = √(ħG/c³)","l_\\text{P} = \\sqrt{\\frac{\\hbar G}{c^3}}"
+CONST_TP_Planck,CONST_hbar,DERIVED_FROM,"t_P = √(ħG/c⁵)","t_\\text{P} = \\sqrt{\\frac{\\hbar G}{c^5}}"
+CONST_TP_Planck,CONST_G,DERIVED_FROM,"t_P = √(ħG/c⁵)","t_\\text{P} = \\sqrt{\\frac{\\hbar G}{c^5}}"
+CONST_ke,CONST_eps0,DERIVED_FROM,"k_e = 1/(4πε₀)","k_e = \\frac{1}{4\\pi\\varepsilon_0}"
+CONST_ke,CONST_pi,RELATED_TO,"k_e = 1/(4πε₀)","k_e = \\frac{1}{4\\pi\\varepsilon_0}"
+CONST_hc,SI_h,DERIVED_FROM,"hc = h·c","hc = h\\cdot c"
+CONST_hc,SI_c,DERIVED_FROM,"hc = h·c","hc = h\\cdot c"
+CONST_hbar_c,CONST_hbar,DERIVED_FROM,"ħc = ħ·c","\\hbar c = \\hbar\\cdot c"
+CONST_hbar_c,SI_c,DERIVED_FROM,"ħc = ħ·c","\\hbar c = \\hbar\\cdot c"
+CONST_MSun,CONST_G,RELATED_TO,"G·M_☉ = 1.3271244×10²⁰ m³/s²","G\\cdot M_\\odot"
+FORMULA_AlphaDef,CONST_alpha,DEFINES,"α is defined as e²/(4πε₀ħc)","\\alpha = \\frac{e^2}{4\\pi\\varepsilon_0\\hbar c}"
+FORMULA_BohrRadiusDef,CONST_a0,DEFINES,"Bohr radius from first principles","a_0 = \\frac{4\\pi\\varepsilon_0\\hbar^2}{m_e e^2}"
+FORMULA_BohrRadiusAlpha,CONST_a0,DEFINES,"Bohr radius from α","a_0 = \\frac{\\hbar}{\\alpha m_e c}"
+FORMULA_RydbergConstantDef,CONST_Rinf,DEFINES,"Rydberg constant from constants","R_\\infty = \\frac{m_e e^4}{8\\varepsilon_0^2 h^3 c}"
+FORMULA_RydbergConstantAlpha,CONST_Rinf,DEFINES,"Rydberg constant from α","R_\\infty = \\frac{\\alpha^2 m_e c}{2h}"
+FORMULA_RydbergEnergyDef,CONST_Ry,DEFINES,"Rydberg energy from R∞","\\text{Ry} = hcR_\\infty"
+FORMULA_RydbergEnergyAlpha,CONST_Ry,DEFINES,"Rydberg energy from α","\\text{Ry} = \\frac12\\alpha^2 m_e c^2"
+FORMULA_ComptonWavelengthDef,CONST_lambdaC_e,DEFINES,"Compton wavelength","\\lambda_\\text{C} = \\frac{h}{m_e c}"
+FORMULA_ClassicalElectronRadius,CONST_re,DEFINES,"Classical electron radius","r_e = \\frac{e^2}{4\\pi\\varepsilon_0 m_e c^2}"
+FORMULA_BohrMagnetonDef,CONST_muB,DEFINES,"Bohr magneton","\\mu_\\text{B} = \\frac{e\\hbar}{2m_e}"
+FORMULA_NuclearMagnetonDef,CONST_muN,DEFINES,"Nuclear magneton","\\mu_\\text{N} = \\frac{e\\hbar}{2m_p}"
+FORMULA_StefanBoltzmannConstDef,CONST_sigma_SB,DEFINES,"Stefan-Boltzmann constant derivation","\\sigma = \\frac{2\\pi^5k^4}{15h^3c^2}"
+FORMULA_MolarGasConstantDef,CONST_R,DEFINES,"Molar gas constant","R = N_\\text{A}k"
+FORMULA_FaradayConstantDef,CONST_F,DEFINES,"Faraday constant","F = N_\\text{A}e"
+FORMULA_HartreeEnergyDef,CONST_Eh,DEFINES,"Hartree energy","E_\\text{h} = 2\\,\\text{Ry} = \\alpha^2 m_e c^2"
+FORMULA_C1RadiationConst,CONST_c1,DEFINES,"First radiation constant","c_1 = 2\\pi h c^2"
+FORMULA_C2RadiationConst,CONST_c2,DEFINES,"Second radiation constant","c_2 = \\frac{hc}{k}"
+FORMULA_WeakMassRelation,CONST_sin2thetaW,DEFINES,"Weak mixing angle from masses","\\sin^2\\theta_\\text{W} = 1 - \\frac{m_\\text{W}^2}{m_\\text{Z}^2}"
+FORMULA_PlanckMassDef,CONST_MP_Planck,DEFINES,"Planck mass derivation","m_\\text{P} = \\sqrt{\\frac{\\hbar c}{G}}"
+FORMULA_PlanckLengthDef,CONST_LP_Planck,DEFINES,"Planck length derivation","l_\\text{P} = \\sqrt{\\frac{\\hbar G}{c^3}}"
+FORMULA_PlanckTimeDef,CONST_TP_Planck,DEFINES,"Planck time derivation","t_\\text{P} = \\sqrt{\\frac{\\hbar G}{c^5}}"
+FORMULA_PlanckEnergyDef,CONST_EP_Planck,DEFINES,"Planck energy derivation","E_\\text{P} = \\sqrt{\\frac{\\hbar c^5}{G}}"
+FORMULA_PlanckTempDef,CONST_TP_Planck_temp,DEFINES,"Planck temperature derivation","T_\\text{P} = \\frac{m_\\text{P}c^2}{k}"
+FORMULA_JosephsonConstDef,CONST_KJ,DEFINES,"Josephson constant","K_\\text{J} = \\frac{2e}{h}"
+FORMULA_vonKlitzingConstDef,CONST_RK,DEFINES,"von Klitzing constant","R_\\text{K} = \\frac{h}{e^2}"
+FORMULA_FaradayConstantDef,CONST_F,DEFINES,"Faraday constant","F = N_\\text{A}e"
+FORMULA_EinsteinMassEnergy,SI_c,DEFINES,"E = mc² defines mass-energy relation using c",E=mc^2
+FORMULA_CriticalDensity,CONST_rhocrit,DEFINES,"Critical density of universe","\\rho_\\text{crit} = \\frac{3H_0^2}{8\\pi G}"
+FORMULA_HydrogenEnergy,CONST_Ry,APPEARS_IN,"Hydrogen levels defined by R_y","E_n = -R_y/n^2"
+FORMULA_HydrogenEnergy,CONST_alpha,APPEARS_IN,"Hydrogen levels defined by α","E_n = -\\frac{\\alpha^2 m_e c^2}{2n^2}"
+FORMULA_ComptonWavelengthReduced,CONST_lambdaC_e,DEFINES,"Reduced Compton wavelength","\\displaystyle\\not\\lambda_\\text{C} = \\frac{\\hbar}{m_e c}"
+FORMULA_ComptonWavelengthReduced,CONST_a0,RELATED_TO,"ƛ_C = a₀·α","\\displaystyle\\not\\lambda_\\text{C} = a_0\\alpha"
+FORMULA_BohrRadiusAlpha,CONST_alpha,APPEARS_IN,"Bohr radius in α form uses α","a_0 = \\frac{\\hbar}{\\alpha m_e c}"
+FORMULA_SchwarzschildRadius,CONST_G,APPEARS_IN,"Schwarzschild radius formula","r_s = \\frac{2GM}{c^2}"
+FORMULA_SchwarzschildRadius,SI_c,APPEARS_IN,"Schwarzschild radius formula","r_s = \\frac{2GM}{c^2}"
+FORMULA_PlanckLaw,SI_h,APPEARS_IN,"Planck's law foundation","u = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/(kT)}-1}"
+FORMULA_PlanckLaw,SI_k,APPEARS_IN,"Planck's law contains kT","u = \\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/(kT)}-1}"
+SI_Delta_nu_Cs,SI_h,RELATED_TO,"Used in kilogram realization via h", "1 kg = (Δν_Cs·h)/c² × 1.4755×10⁴⁰"
+CONST_rhocrit,CONST_H0,DERIVED_FROM,"ρ_crit depends on H₀²","\\rho_\\text{crit} = \\frac{3H_0^2}{8\\pi G}"
+CONST_Lambda_CC,CONST_H0,DERIVED_FROM,"Λ = Ω_Λ·3H₀²/c²","\\Lambda = \\Omega_\\Lambda\\frac{3H_0^2}{c^2}"
+CONST_rhocrit,CONST_G,DERIVED_FROM,"ρ_crit depends on G","\\rho_\\text{crit} = \\frac{3H_0^2}{8\\pi G}"
+CONST_H0,CONST_rhocrit,RELATED_TO,"H₀ defines critical density",""
+FORMULA_EinsteinMassEnergy,FORMULA_RelativisticEnergyMomentum,DERIVES_FROM,"E² = (pc)²+(mc²)² extends E=mc² for moving particles",E=mc^2 → E^2 = (pc)^2+(mc^2)^2
+FORMULA_LorentzFactor,FORMULA_RelativisticMomentum,DERIVES_FROM,"Relativistic momentum requires Lorentz factor","p = γmv where γ = 1/√(1-v²/c²)"
+FORMULA_LorentzFactor,FORMULA_TimeDilation,DERIVES_FROM,"Time dilation uses Lorentz factor","Δt' = γΔt"
+FORMULA_LorentzFactor,FORMULA_LengthContraction,DERIVES_FROM,"Length contraction uses Lorentz factor","L' = L/γ"
+FORMULA_LorentzFactor,FORMULA_RelativisticEnergyMomentum,DERIVES_FROM,"Relativistic energy-momentum uses γ through p","E² = (pc)² + (mc²)²"
+FORMULA_GaussLaw,FORMULA_MaxwellEqs,PART_OF,"One of Maxwell's four equations",∇·E = ρ/ε₀
+FORMULA_GaussMag,FORMULA_MaxwellEqs,PART_OF,"One of Maxwell's four equations",∇·B = 0
+FORMULA_Faraday,FORMULA_MaxwellEqs,PART_OF,"One of Maxwell's four equations",∇×E = -∂B/∂t
+FORMULA_AmpereMaxwell,FORMULA_MaxwellEqs,PART_OF,"One of Maxwell's four equations",∇×B = μ₀J+μ₀ε₀∂E/∂t
+FORMULA_Schwarzschild,FORMULA_SchwarzschildRadius,DERIVES_FROM,"Schwarzschild radius from Schwarzschild metric","Set g_tt = 0 → r_s = 2GM/c²"
+FORMULA_Friedmann1,FORMULA_CriticalDensity,DERIVES_FROM,"Critical density from Friedmann (flat, Λ=0)","ρ_crit = 3H₀²/(8πG)"
+FORMULA_RydbergConstantDef,FORMULA_RydbergEnergyDef,DERIVES_FROM,"Rydberg energy = hc·R∞","Ry = hcR∞"
+FORMULA_RydbergConstantAlpha,FORMULA_RydbergEnergyAlpha,DERIVES_FROM,"R_y = ½α²m_e·c² derived from R∞ = α²m_e·c/(2h)","Ry = α²m_e·c²/2"
+FORMULA_BohrRadiusDef,FORMULA_BohrRadiusAlpha,DERIVES_FROM,"Bohr radius from α alternative","a₀ = ħ/(αm_e·c)"
+FORMULA_Ritz,FORMULA_RydbergConstantDef,DERIVES_FROM,"Ritz formula uses Rydberg constant","1/λ = R∞(1/n²-1/m²)"
+SI_c,SUBFIELD_Relativity,BELONGS_TO,"c is fundamental to relativity",,
+SI_c,SUBFIELD_Electromagnetism,BELONGS_TO,"c appears in Maxwell's equations",,
+SI_h,SUBFIELD_Quantum,BELONGS_TO,"h is fundamental to quantum mechanics",,
+SI_k,SUBFIELD_Thermodynamics,BELONGS_TO,"k is fundamental to thermodynamics",,
+CONST_G,SUBFIELD_Relativity,BELONGS_TO,"G is fundamental to GR and gravitation",,
+CONST_alpha,SUBFIELD_Electromagnetism,BELONGS_TO,"α is the EM coupling constant",,
+CONST_eps0,SUBFIELD_Electromagnetism,BELONGS_TO,"ε₀ in Maxwell's equations",,
+CONST_mu0,SUBFIELD_Electromagnetism,BELONGS_TO,"μ₀ in Maxwell's equations",,
+CONST_me,SUBFIELD_Atomic,BELONGS_TO,"Electron mass in atomic physics",,
+CONST_mp,SUBFIELD_Nuclear,BELONGS_TO,"Proton mass in nuclear physics",,
+CONST_a0,SUBFIELD_Atomic,BELONGS_TO,"Bohr radius is atomic scale",,
+CONST_Rinf,SUBFIELD_Atomic,BELONGS_TO,"Rydberg constant in spectroscopy",,
+CONST_Msun,SUBFIELD_Astrophysics,BELONGS_TO,"Solar mass in astrophysics",,
+CONST_H0,SUBFIELD_Cosmology,BELONGS_TO,"Hubble constant in cosmology",,
+CONST_GF,SUBFIELD_Particle,BELONGS_TO,"Fermi constant in weak interactions",,
+CONST_MP_Planck,SUBFIELD_General,BELONGS_TO,"Planck unit — fundamental scale",,
+FORMULA_EinsteinMassEnergy,SUBFIELD_Relativity,BELONGS_TO,"E=mc² is cornerstone of relativity",,
+FORMULA_EFE,SUBFIELD_Relativity,BELONGS_TO,"Einstein field equations of GR",,
+FORMULA_SchrodingerTD,SUBFIELD_Quantum,BELONGS_TO,"TDSE is fundamental to quantum mechanics",,
+FORMULA_Coulomb,SUBFIELD_Electromagnetism,BELONGS_TO,"Coulomb's law in electrostatics",,
+FORMULA_IdealGas,SUBFIELD_Thermodynamics,BELONGS_TO,"Ideal gas law in thermodynamics",,
+FORMULA_Friedmann1,SUBFIELD_Cosmology,BELONGS_TO,"Friedmann equation in cosmology",,
+FORMULA_Gravity,SUBFIELD_Mechanics,BELONGS_TO,"Newton's law of gravitation",,
+FORMULA_RunningCoupling,SUBFIELD_Particle,BELONGS_TO,"Running coupling in QCD",,
+FORMULA_BohrRadiusDef,SUBFIELD_Atomic,BELONGS_TO,"Bohr radius in atomic theory",,
+FORMULA_PlanckLaw,SUBFIELD_Quantum,BELONGS_TO,"Planck's law — birth of quantum mechanics",,
+FORMULA_StefanBoltzmann,SUBFIELD_Thermodynamics,BELONGS_TO,"Stefan-Boltzmann law in thermal radiation",,

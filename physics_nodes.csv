@@ -1,0 +1,240 @@
+﻿:ID,name,symbol,numericValue,unit,uncertainty,isExact,subfield,description,wikipediaUrl,latexNotation,:LABEL
+SI_Delta_nu_Cs,"hyperfine transition frequency of Cs-133",Δν_Cs,9192631770,Hz,0,true,General,"Defining constant of SI — the unperturbed ground-state hyperfine transition frequency of the cesium-133 atom",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,Delta\\nu_\\text{Cs},Constant
+SI_c,"speed of light in vacuum",c,299792458,m·s⁻¹,0,true,General,"Defining constant of SI — speed of light in vacuum",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,c,Constant
+SI_h,"Planck constant",h,6.62607015e-34,J·Hz⁻¹,0,true,General,"Defining constant of SI — Planck constant",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,h,Constant
+SI_e,"elementary charge",e,1.602176634e-19,C,0,true,General,"Defining constant of SI — elementary charge",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,e,Constant
+SI_k,"Boltzmann constant",k,1.380649e-23,J·K⁻¹,0,true,General,"Defining constant of SI — Boltzmann constant",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,k,Constant
+SI_NA,"Avogadro constant",N_A,6.02214076e23,mol⁻¹,0,true,General,"Defining constant of SI — Avogadro constant",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,N_\\text{A},Constant
+SI_Kcd,"luminous efficacy of monochromatic radiation",K_cd,683,lm·W⁻¹,0,true,General,"Defining constant of SI — luminous efficacy of 540×10¹² Hz radiation",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,K_\\text{cd},Constant
+CONST_hbar,"reduced Planck constant",ħ,1.0545718176461565e-34,J·s,0,true,General,"h/(2π) — reduced Planck constant (Dirac's constant)",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\hbar,Constant
+CONST_G,"Newtonian constant of gravitation",G,6.67430e-11,m³·kg⁻¹·s⁻²,2.2e-5,false,General,"Newtonian constant of gravitation — least precisely known fundamental constant",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,G,Constant
+CONST_alpha,"fine-structure constant",α,0.0072973525643,,1.6e-10,false,General,"Fine-structure constant — strength of electromagnetic interaction",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\alpha,Constant
+CONST_alpha_inv,"inverse fine-structure constant",α⁻¹,137.035999177,,2.1e-10,false,General,"Inverse fine-structure constant",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\alpha^{-1},Constant
+CONST_eps0,"vacuum electric permittivity",ε₀,8.8541878128e-12,F·m⁻¹,1.5e-10,false,Electromagnetism,"Vacuum electric permittivity — derived from α and SI constants",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\varepsilon_0,Constant
+CONST_mu0,"vacuum magnetic permeability",μ₀,1.25663706212e-6,N·A⁻²,1.5e-10,false,Electromagnetism,"Vacuum magnetic permeability — derived from α and SI constants",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\mu_0,Constant
+CONST_Z0,"characteristic impedance of vacuum",Z₀,376.730313668,Ω,1.5e-10,false,Electromagnetism,"Wave impedance of free space",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,Z_0,Constant
+CONST_KJ,"Josephson constant",K_J,483597.84841698e9,Hz·V⁻¹,0,true,Electromagnetism,"Josephson constant — exact from SI defining constants",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,K_\\text{J},Constant
+CONST_RK,"von Klitzing constant",R_K,25812.8074593045,Ω,0,true,Electromagnetism,"von Klitzing constant (quantum Hall) — exact from SI defining constants",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,R_\\text{K},Constant
+CONST_muB,"Bohr magneton",μ_B,9.2740100783e-24,J·T⁻¹,3.0e-10,false,Atomic,"Bohr magneton — magnetic moment of an electron due to its orbital motion",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\mu_\\text{B},Constant
+CONST_muN,"nuclear magneton",μ_N,5.0507837461e-27,J·T⁻¹,3.0e-10,false,Nuclear,"Nuclear magneton — magnetic moment of a nucleus due to its orbital motion",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\mu_\\text{N},Constant
+CONST_Phi0,"magnetic flux quantum",Φ₀,2.067833848e-15,Wb,0,true,Electromagnetism,"Magnetic flux quantum — exact from SI defining constants",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\Phi_0,Constant
+CONST_me,"electron mass",m_e,9.1093837015e-31,kg,3.0e-10,false,Atomic,"Electron rest mass",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,m_\\text{e},Constant
+CONST_mp,"proton mass",m_p,1.67262192369e-27,kg,3.0e-10,false,Nuclear,"Proton rest mass",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,m_\\text{p},Constant
+CONST_mn,"neutron mass",m_n,1.67492749804e-27,kg,5.6e-10,false,Nuclear,"Neutron rest mass",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,m_\\text{n},Constant
+CONST_mmu,"muon mass",m_μ,1.883531627e-28,kg,2.2e-8,false,Particle,"Muon rest mass",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,m_\\mu,Constant
+CONST_mtau,"tau mass",m_τ,3.16754e-27,kg,6.6e-5,false,Particle,"Tau lepton rest mass",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,m_\\tau,Constant
+CONST_u,"atomic mass unit",u,1.66053906660e-27,kg,3.0e-10,false,General,"Unified atomic mass unit (dalton) — 1/12 mass of ¹²C",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,u,Constant
+CONST_a0,"Bohr radius",a₀,5.29177210903e-11,m,1.5e-10,false,Atomic,"Bohr radius — most probable distance between proton and electron in hydrogen",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,a_0,Constant
+CONST_Rinf,"Rydberg constant",R_∞,10973731.568160,m⁻¹,1.9e-12,false,Atomic,"Rydberg constant — wavenumber of the Lyman limit for hydrogen",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,R_\\infty,Constant
+CONST_Ry,"Rydberg energy",R_y,13.605693122994,eV,2.6e-12,false,Atomic,"Rydberg energy — binding energy of hydrogen ground state (1 Ry = ½ hartree)",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\text{Ry},Constant
+CONST_lambdaC_e,"electron Compton wavelength",λ_Cₑ,2.42631023867e-12,m,3.0e-10,false,Atomic,"Electron Compton wavelength — quantum scale of electron",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\lambda_\\text{C},Constant
+CONST_re,"classical electron radius",r_e,2.8179403262e-15,m,4.5e-10,false,Atomic,"Classical electron radius — radius of charged sphere with self-energy = m_e·c²",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,r_\\text{e},Constant
+CONST_sigma_e,"Thomson cross section",σ_e,0.66524587334e-28,m²,9.3e-10,false,Atomic,"Thomson scattering cross section for an electron",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\sigma_\\text{e},Constant
+CONST_ge,"electron g-factor",g_e,-2.00231930436256,,1.7e-13,false,Atomic,"Electron g-factor — anomalous magnetic moment",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,g_\\text{e},Constant
+CONST_gp,"proton g-factor",g_p,5.5856946893,,2.9e-10,false,Nuclear,"Proton g-factor",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,g_\\text{p},Constant
+CONST_R,"molar gas constant",R,8.31446261815324,J·mol⁻¹·K⁻¹,0,true,Thermodynamics,"Molar gas constant — R = N_A·k",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,R,Constant
+CONST_F,"Faraday constant",F,96485.33212331001,C·mol⁻¹,0,true,Electromagnetism,"Faraday constant — F = N_A·e",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,F,Constant
+CONST_sigma_SB,"Stefan-Boltzmann constant",σ,5.670374419e-8,W·m⁻²·K⁻⁴,0,true,Thermodynamics,"Stefan-Boltzmann constant — relates blackbody radiance to temperature^4",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,\\sigma,Constant
+CONST_c1,"first radiation constant",c₁,3.741771852e-16,W·m²,0,true,Quantum,"First radiation constant — c₁ = 2πhc²",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,c_1,Constant
+CONST_c2,"second radiation constant",c₂,0.014387769,m·K,0,true,Quantum,"Second radiation constant — c₂ = hc/k",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,c_2,Constant
+CONST_Vm_STP,"molar volume of ideal gas at STP",V_m,0.02241396954,m³·mol⁻¹,0,true,Thermodynamics,"Molar volume of an ideal gas at 273.15 K and 101.325 kPa",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,V_\\text{m},Constant
+CONST_GF,"Fermi coupling constant",G_F,1.1663787e-5,GeV⁻²,5.1e-7,false,Particle,"Fermi coupling constant — strength of weak interaction",https://en.wikipedia.org/wiki/Fermi%27s_interaction,G_\\text{F},Constant
+CONST_alpha_sZ,"strong coupling constant at m_Z",α_s(m_Z),0.1179,,7.7e-3,false,Particle,"Strong coupling constant at the Z pole",https://en.wikipedia.org/wiki/Coupling_constant,\\alpha_\\text{s}(m_Z),Constant
+CONST_mW,"W boson mass",m_W,80.379,GeV/c²,1.5e-4,false,Particle,"W boson rest mass",https://en.wikipedia.org/wiki/W_and_Z_bosons,m_\\text{W},Constant
+CONST_mZ,"Z boson mass",m_Z,91.1876,GeV/c²,2.3e-5,false,Particle,"Z boson rest mass",https://en.wikipedia.org/wiki/W_and_Z_bosons,m_\\text{Z},Constant
+CONST_mH,"Higgs boson mass",m_H,125.20,GeV/c²,8.8e-4,false,Particle,"Higgs boson rest mass",https://en.wikipedia.org/wiki/Higgs_boson,m_\\text{H},Constant
+CONST_mt,"top quark mass",m_t,172.76,GeV/c²,1.7e-3,false,Particle,"Top quark rest mass",https://en.wikipedia.org/wiki/Top_quark,m_\\text{t},Constant
+CONST_mb,"bottom quark mass",m_b,4.18,GeV/c²,7.2e-3,false,Particle,"Bottom quark rest mass (MSbar scheme)",https://en.wikipedia.org/wiki/Bottom_quark,m_\\text{b},Constant
+CONST_sin2thetaW,"weak mixing angle (sin²θ_W)",sin²θ_W,0.23122,,1.7e-4,false,Particle,"Weinberg angle — sin²θ_W = 1 - m_W²/m_Z² at the Z pole",https://en.wikipedia.org/wiki/Weinberg_angle,\\sin^2\\theta_\\text{W},Constant
+CONST_H0,"Hubble constant",H₀,67.4,km·s⁻¹·Mpc⁻¹,7.4e-3,false,Cosmology,"Hubble constant — current expansion rate (Planck 2018 TT+lowE+lensing)",https://en.wikipedia.org/wiki/Hubble%27s_law,H_0,Constant
+CONST_H0_SH0ES,"Hubble constant (SH0ES)",H₀,73.0,km·s⁻¹·Mpc⁻¹,1.4e-2,false,Cosmology,"Hubble constant from SH0ES (supernovae + Cepheids) — tension with Planck",https://en.wikipedia.org/wiki/Hubble%27s_law,H_0^\\text{SH0ES},Constant
+CONST_TCMB,"CMB temperature",T_CMB,2.7255,K,2.2e-4,false,Cosmology,"Cosmic microwave background blackbody temperature",https://en.wikipedia.org/wiki/Cosmic_microwave_background,T_\\text{CMB},Constant
+CONST_Omegam,"matter density parameter (Ω_m)",Ω_m,0.315,,2.2e-2,false,Cosmology,"Total matter density parameter (Planck 2018)",https://en.wikipedia.org/wiki/Lambda-CDM_model,\\Omega_\\text{m},Constant
+CONST_OmegaL,"dark energy density parameter (Ω_Λ)",Ω_Λ,0.685,,1.0e-2,false,Cosmology,"Dark energy density parameter (Planck 2018)",https://en.wikipedia.org/wiki/Lambda-CDM_model,\\Omega_\\Lambda,Constant
+CONST_Omegab,"baryon density parameter (Ω_b)",Ω_b,0.0493,,1.2e-2,false,Cosmology,"Baryonic matter density parameter (Planck 2018)",https://en.wikipedia.org/wiki/Lambda-CDM_model,\\Omega_\\text{b},Constant
+CONST_ns,"scalar spectral index",n_s,0.965,,4.1e-3,false,Cosmology,"Scalar spectral index of primordial power spectrum (Planck 2018)",https://en.wikipedia.org/wiki/Planck_(spacecraft),n_\\text{s},Constant
+CONST_sigma8,"matter fluctuation amplitude (σ₈)",σ₈,0.811,,7.4e-3,false,Cosmology,"RMS matter fluctuation in 8h⁻¹ Mpc spheres (Planck 2018)",https://en.wikipedia.org/wiki/Lambda-CDM_model,\\sigma_8,Constant
+CONST_tau_reion,"reionization optical depth",τ,0.054,,1.3e-1,false,Cosmology,"Reionization optical depth (Planck 2018)",https://en.wikipedia.org/wiki/Reionization,\\tau,Constant
+CONST_MSun,"solar mass",M_☉,1.98847e30,kg,2.5e-5,false,Astrophysics,"Solar mass",https://en.wikipedia.org/wiki/Solar_mass,M_\\odot,Constant
+CONST_RSun,"solar radius",R_☉,6.957e8,m,1.4e-4,false,Astrophysics,"Solar radius",https://en.wikipedia.org/wiki/Solar_radius,R_\\odot,Constant
+CONST_LSun,"solar luminosity",L_☉,3.828e26,W,5.2e-4,false,Astrophysics,"Solar luminosity",https://en.wikipedia.org/wiki/Solar_luminosity,L_\\odot,Constant
+CONST_MEarth,"Earth mass",M_⊕,5.9722e24,kg,1.0e-4,false,Astrophysics,"Earth mass",https://en.wikipedia.org/wiki/Earth_mass,M_\\oplus,Constant
+CONST_REarth,"Earth equatorial radius",R_⊕,6.378137e6,m,,false,Astrophysics,"Earth equatorial radius",https://en.wikipedia.org/wiki/Earth_radius,R_\\oplus,Constant
+CONST_AU,"astronomical unit",AU,1.49597870700e11,m,0,true,Astrophysics,"Astronomical unit — exact definition",https://en.wikipedia.org/wiki/Astronomical_unit,\\text{AU},Constant
+CONST_pc,"parsec",pc,3.08567758128e16,m,0,true,Astrophysics,"Parsec — exactly 648000/π AU",https://en.wikipedia.org/wiki/Parsec,\\text{pc},Constant
+CONST_ly,"light-year",ly,9.4607304725808e15,m,,false,Astrophysics,"Light-year — distance light travels in one Julian year",https://en.wikipedia.org/wiki/Light-year,\\text{ly},Constant
+CONST_gyear,"Julian year",yr,31557600,s,0,true,Astrophysics,"Julian year — exactly 365.25 days",https://en.wikipedia.org/wiki/Year,\\text{yr},Constant
+CONST_g0,"standard gravity",g₀,9.80665,m·s⁻²,0,true,General,"Standard acceleration of gravity on Earth",https://en.wikipedia.org/wiki/Gravity_of_Earth,g,Constant
+CONST_atm,"standard atmosphere",atm,101325,Pa,0,true,Thermodynamics,"Standard atmosphere — exactly 101325 Pa",https://en.wikipedia.org/wiki/Atmosphere_(unit),\\text{atm},Constant
+CONST_pi,"pi",π,3.141592653589793,,0,true,Mathematics,"Archimedes' constant — ratio of circle circumference to diameter",https://en.wikipedia.org/wiki/Pi,\\pi,Constant
+CONST_euler,"Euler's number",e,2.718281828459045,,0,true,Mathematics,"Base of natural logarithm",https://en.wikipedia.org/wiki/E_(mathematical_constant),e,Constant
+CONST_Eh,"hartree energy",E_h,4.3597447222071e-18,J,1.5e-10,false,Atomic,"Hartree energy — 2 Ry = α²·m_e·c²",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,E_\\text{h},Constant
+CONST_hartree,"hartree (atomic unit energy)",E_h,27.211386245988,eV,1.5e-10,false,Atomic,"Hartree energy in electronvolts",https://physics.nist.gov/cgi-bin/cuu/Value?eql=0,E_\\text{h},Constant
+CONST_b_Wien,"Wien displacement constant",b,2.897771955e-3,m·K,0,true,Thermodynamics,"Wien displacement constant — b = hc/(k·x) where x solves xeˣ/(eˣ-1) = 5",https://en.wikipedia.org/wiki/Wien%27s_displacement_law,b,Constant
+CONST_GF_hc,"Fermi coupling constant (natural units)",G_F/(ħc)³,1.1663787e-5,GeV⁻²,5.1e-7,false,Particle,"Fermi coupling constant in natural units",https://en.wikipedia.org/wiki/Fermi%27s_interaction,G_\\text{F}/(\\hbar c)^3,Constant
+CONST_Lambda_CC,"cosmological constant",Λ,1.1056e-52,m⁻²,2.4e-2,false,Cosmology,"Cosmological constant from Planck 2018 (Ω_Λ·3H₀²/c²)",https://en.wikipedia.org/wiki/Cosmological_constant,\\Lambda,Constant
+CONST_rhocrit,"critical density of universe",ρ_crit,8.5e-27,kg·m⁻³,2.2e-2,false,Cosmology,"Critical density of the universe — ρ_c = 3H₀²/(8πG)",https://en.wikipedia.org/wiki/Friedmann_equations,\\rho_\\text{c},Constant
+CONST_ke,"Coulomb constant",k_e,8.9875517873681764e9,N·m²·C⁻²,0,true,Electromagnetism,"Coulomb constant — k_e = 1/(4πε₀)",https://en.wikipedia.org/wiki/Coulomb%27s_law,k_\\text{e},Constant
+CONST_molar_Planck,"Planck constant in molar form",N_A·h,3.9903127128934314e-10,J·s·mol⁻¹,0,true,General,"Product of Avogadro and Planck constants",https://en.wikipedia.org/wiki/Planck_constant,N_\\text{A}h,Constant
+CONST_hc,"Planck constant × speed of light",hc,1.9864458571489286e-25,J·m,0,true,General,"Planck constant times speed of light",https://en.wikipedia.org/wiki/Planck_constant,hc,Constant
+CONST_hbar_c,"reduced Planck constant × speed of light",ħc,3.161526773703855e-26,J·m,0,true,General,"Reduced Planck constant times speed of light — ~197.327 MeV·fm",https://en.wikipedia.org/wiki/Planck_constant,\\hbar c,Constant
+CONST_Lambda_QCD,"QCD scale",Λ_QCD,0.213,GeV,,false,Particle,"QCD scale — where strong coupling becomes O(1)",https://en.wikipedia.org/wiki/QCD_scale,\\Lambda_\\text{QCD},Constant
+CONST_g_weak,"weak coupling constant (Fermi)",g_w,0.653,,,false,Particle,"Weak coupling constant — g_w = √(G_F·8·m_W²/√2)",https://en.wikipedia.org/wiki/Weak_interaction,g_\\text{w},Constant
+CONST_Vud,"CKM matrix element V_ud",V_ud,0.97370,,1.0e-4,false,Particle,"CKM matrix element — up-down quark mixing",https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix,V_\\text{ud},Constant
+CONST_Vus,"CKM matrix element V_us",V_us,0.2245,,4.4e-3,false,Particle,"CKM matrix element — up-strange quark mixing",https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix,V_\\text{us},Constant
+CONST_Vub,"CKM matrix element V_ub",V_ub,0.00382,,1.3e-1,false,Particle,"CKM matrix element — up-bottom quark mixing",https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix,V_\\text{ub},Constant
+CONST_Vcb,"CKM matrix element V_cb",V_cb,0.0410,,6.1e-2,false,Particle,"CKM matrix element — charm-bottom quark mixing",https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix,V_\\text{cb},Constant
+CONST_delta_KM,"KM phase (CP violation)",δ_KM,1.208,rad,2.1e-2,false,Particle,"Kobayashi-Maskawa CP-violating phase",https://en.wikipedia.org/wiki/Cabibbo%E2%80%93Kobayashi%E2%80%93Maskawa_matrix,\\delta_\\text{KM},Constant
+CONST_fpi,"pion decay constant",f_π,130.2,MeV,,false,Particle,"Pion decay constant",https://en.wikipedia.org/wiki/Pion_decay_constant,f_\\pi,Constant
+CONST_theta_12,"solar neutrino mixing angle (θ₁₂)",θ₁₂,0.583,rad,2.1e-2,false,Particle,"Solar neutrino mixing angle — θ₁₂ from PMNS matrix",https://en.wikipedia.org/wiki/Pontecorvo%E2%80%93Maki%E2%80%93Nakagawa%E2%80%93Sakata_matrix,\\theta_{12},Constant
+CONST_theta_23,"atmospheric neutrino mixing angle (θ₂₃)",θ₂₃,0.854,rad,3.3e-2,false,Particle,"Atmospheric neutrino mixing angle — θ₂₃ from PMNS matrix",https://en.wikipedia.org/wiki/Pontecorvo%E2%80%93Maki%E2%80%93Nakagawa%E2%80%93Sakata_matrix,\\theta_{23},Constant
+CONST_theta_13,"reactor neutrino mixing angle (θ₁₃)",θ₁₃,0.151,rad,4.0e-2,false,Particle,"Reactor neutrino mixing angle — θ₁₃ from PMNS matrix",https://en.wikipedia.org/wiki/Pontecorvo%E2%80%93Maki%E2%80%93Nakagawa%E2%80%93Sakata_matrix,\\theta_{13},Constant
+CONST_Delta_m21_sq,"solar mass splitting (Δm₂₁²)",Δm₂₁²,7.53e-5,eV²/c⁴,2.7e-2,false,Particle,"Solar neutrino mass-squared splitting",https://en.wikipedia.org/wiki/Neutrino_oscillation,\\Delta m_{21}^2,Constant
+CONST_Delta_m32_sq,"atmospheric mass splitting (Δm₃₂²)",Δm₃₂²,2.453e-3,eV²/c⁴,1.4e-2,false,Particle,"Atmospheric neutrino mass-squared splitting (normal ordering)",https://en.wikipedia.org/wiki/Neutrino_oscillation,\\Delta m_{32}^2,Constant
+CONST_MP_Planck,"Planck mass",m_P,2.176434e-8,kg,2.2e-5,false,General,"Planck mass — √(ħc/G)",https://en.wikipedia.org/wiki/Planck_units,m_\\text{P},Constant
+CONST_LP_Planck,"Planck length",l_P,1.616255e-35,m,2.2e-5,false,General,"Planck length — √(ħG/c³)",https://en.wikipedia.org/wiki/Planck_units,l_\\text{P},Constant
+CONST_TP_Planck,"Planck time",t_P,5.391247e-44,s,2.2e-5,false,General,"Planck time — √(ħG/c⁵)",https://en.wikipedia.org/wiki/Planck_units,t_\\text{P},Constant
+CONST_EP_Planck,"Planck energy",E_P,1.956081e9,J,2.2e-5,false,General,"Planck energy — √(ħc⁵/G) ~ 1.22×10¹⁹ GeV",https://en.wikipedia.org/wiki/Planck_units,E_\\text{P},Constant
+CONST_TP_Planck_temp,"Planck temperature",T_P,1.416784e32,K,2.2e-5,false,General,"Planck temperature — m_P·c²/k",https://en.wikipedia.org/wiki/Planck_units,T_\\text{P},Constant
+CONST_Lambda_bi,"baryon asymmetry (η_b)",η_b,6.12e-10,,3.3e-2,false,Cosmology,"Baryon-to-photon ratio",https://en.wikipedia.org/wiki/Baryon_asymmetry,\\eta_\\text{b},Constant
+CONST_YHe,"primordial helium abundance",Y_P,0.245,,1.2e-2,false,Cosmology,"Primordial helium mass fraction (BBN)",https://en.wikipedia.org/wiki/Big_Bang_nucleosynthesis,Y_\\text{P},Constant
+CONST_g_nucleon,"proton-neutron mass difference",Δm_np,2.3055e-30,kg,,false,Nuclear,"Proton-neutron mass difference — 1.293 MeV/c²",https://en.wikipedia.org/wiki/Neutron%E2%80%93proton_ratio,\\Delta m_\\text{np},Constant
+CONST_E_bind_deuteron,"deuteron binding energy",B_D,2.224566,eV,,false,Nuclear,"Deuteron binding energy",https://en.wikipedia.org/wiki/Deuterium,B_\\text{D},Constant
+CONST_G_year,"Gaussian gravitational constant",k_G,0.01720209895,AU^(3/2)·M_☉⁻¹/²·day⁻¹,0,true,Astrophysics,"Gaussian gravitational constant (Gauss's k) — exact definition",https://en.wikipedia.org/wiki/Gaussian_gravitational_constant,k,Constant
+SUBFIELD_General,General,,,,,,General,"Foundational constants spanning multiple domains",https://en.wikipedia.org/wiki/Physical_constant,,Subfield
+SUBFIELD_Mechanics,Mechanics,,,,,,Mechanics,"Classical mechanics — motion, forces, energy, momentum",https://en.wikipedia.org/wiki/Classical_mechanics,,Subfield
+SUBFIELD_Thermodynamics,Thermodynamics,,,,,,Thermodynamics,"Heat, temperature, entropy, and statistical mechanics",https://en.wikipedia.org/wiki/Thermodynamics,,Subfield
+SUBFIELD_Electromagnetism,Electromagnetism,,,,,,Electromagnetism,"Electricity, magnetism, and electromagnetic radiation",https://en.wikipedia.org/wiki/Electromagnetism,,Subfield
+SUBFIELD_Quantum,Quantum Mechanics,,,,,,Quantum,"Quantum mechanics — wave-particle duality, Schrödinger equation",https://en.wikipedia.org/wiki/Quantum_mechanics,,Subfield
+SUBFIELD_Relativity,Relativity,,,,,,Relativity,"Special and general relativity",https://en.wikipedia.org/wiki/Theory_of_relativity,,Subfield
+SUBFIELD_Particle,Particle Physics,,,,,,Particle,"Particle physics — Standard Model, quarks, leptons, gauge bosons",https://en.wikipedia.org/wiki/Particle_physics,,Subfield
+SUBFIELD_Cosmology,Cosmology,,,,,,Cosmology,"Origin, structure, and evolution of the universe",https://en.wikipedia.org/wiki/Physical_cosmology,,Subfield
+SUBFIELD_Astrophysics,Astrophysics,,,,,,Astrophysics,"Physics of stars, planets, and astronomical objects",https://en.wikipedia.org/wiki/Astrophysics,,Subfield
+SUBFIELD_Atomic,Atomic Physics,,,,,,Atomic,"Atomic structure and spectroscopy",https://en.wikipedia.org/wiki/Atomic_physics,,Subfield
+SUBFIELD_Nuclear,Nuclear Physics,,,,,,Nuclear,"Nuclear structure, reactions, and radioactive decay",https://en.wikipedia.org/wiki/Nuclear_physics,,Subfield
+SUBFIELD_Mathematics,Mathematics,,,,,,Mathematics,"Mathematical constants used extensively in physics",https://en.wikipedia.org/wiki/Mathematical_constant,,Subfield
+SUBFIELD_Optics,Optics,,,,,,Optics,"Light, lenses, mirrors, and wave optics",https://en.wikipedia.org/wiki/Optics,,Subfield
+SUBFIELD_Waves,Waves and Oscillations,,,,,,Waves,"Wave phenomena, simple harmonic motion, periodic systems",https://en.wikipedia.org/wiki/Wave,,Subfield
+FORMULA_NewtonsSecond,F = ma,,,,,,Mechanics,"Newton's second law — F = m·a",https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion,"F=ma",Formula
+FORMULA_Gravity,Newton's Law of Gravitation,,,,,,Mechanics,"Universal gravitational force — F = -G·m₁·m₂/r²",https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation,"F=-G\\frac{m_1m_2}{r^2}",Formula
+FORMULA_Coulomb,Coulomb's Law,,,,,,Electromagnetism,"Electrostatic force — F = k_e·q₁·q₂/r² = q₁·q₂/(4πε₀·r²)",https://en.wikipedia.org/wiki/Coulomb%27s_law,"F=\\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1q_2}{r^2}",Formula
+FORMULA_Lorentz,Lorentz Force,,,,,,Electromagnetism,"Lorentz force — F = q(E + v×B)",https://en.wikipedia.org/wiki/Lorentz_force,"\\mathbf{F}=q(\\mathbf{E}+\\mathbf{v}\\times\\mathbf{B})",Formula
+FORMULA_KE_linear,Kinetic Energy,,,,,,Mechanics,"Translational kinetic energy — E_k = ½mv²",https://en.wikipedia.org/wiki/Kinetic_energy,"E_k=\\frac12 mv^2",Formula
+FORMULA_KE_rot,Rotational Kinetic Energy,,,,,,Mechanics,"Rotational kinetic energy — E_k = ½Iω²",https://en.wikipedia.org/wiki/Rotational_energy,"E_k=\\frac12 I\\omega^2",Formula
+FORMULA_Potential_gravity,Newtonian Gravitational Potential Energy,,,,,,Mechanics,"Gravitational potential energy — U = -GMm/r",https://en.wikipedia.org/wiki/Gravitational_energy,"U=-\\frac{GMm}{r}",Formula
+FORMULA_Potential_gravity_near,Earth Surface Gravitational PE,,,,,,Mechanics,"Gravitational potential energy near Earth surface — U = mgh",https://en.wikipedia.org/wiki/Gravitational_energy,"U=mgh",Formula
+FORMULA_Hooke,Hooke's Law,,,,,,Mechanics,"Spring force — F = -kx",https://en.wikipedia.org/wiki/Hooke%27s_law,"F=-kx",Formula
+FORMULA_Momentum,Linear Momentum,,,,,,Mechanics,"Linear momentum — p = mv",https://en.wikipedia.org/wiki/Momentum,"\\mathbf{p}=m\\mathbf{v}",Formula
+FORMULA_AngularMomentum,Angular Momentum,,,,,,Mechanics,"Angular momentum — L = r × p = Iω",https://en.wikipedia.org/wiki/Angular_momentum,"\\mathbf{L}=\\mathbf{r}\\times\\mathbf{p}=I\\boldsymbol{\\omega}",Formula
+FORMULA_Torque,Torque,,,,,,Mechanics,"Torque — τ = r × F",https://en.wikipedia.org/wiki/Torque,"\\boldsymbol{\\tau}=\\mathbf{r}\\times\\mathbf{F}",Formula
+FORMULA_Impulse,Impulse-Momentum,,,,,,Mechanics,"Impulse — J = Δp = ∫F·dt",https://en.wikipedia.org/wiki/Impulse_(physics),"\\mathbf{J}=\\Delta\\mathbf{p}=\\int\\mathbf{F}\\ dt",Formula
+FORMULA_Power,Power,,,,,,Mechanics,"Power — P = W/t = F·v",https://en.wikipedia.org/wiki/Power_(physics),"P=\\frac{W}{t}=\\mathbf{F}\\cdot\\mathbf{v}",Formula
+FORMULA_Work,Work,,,,,,Mechanics,"Work — W = F·d·cosθ",https://en.wikipedia.org/wiki/Work_(physics),"W=Fd\\cos\\theta",Formula
+FORMULA_SpringPeriod,Spring-Mass Period,,,,,,Waves,"Period of a spring-mass system — T = 2π√(m/k)",https://en.wikipedia.org/wiki/Harmonic_oscillator,"T=2\\pi\\sqrt{\\frac{m}{k}}",Formula
+FORMULA_PendulumPeriod,Simple Pendulum Period,,,,,,Waves,"Period of a simple pendulum — T = 2π√(L/g)",https://en.wikipedia.org/wiki/Pendulum,"T=2\\pi\\sqrt{\\frac{L}{g}}",Formula
+FORMULA_Kinematics,Constant Acceleration Kinematics,,,,,,Mechanics,"Uniform acceleration — v² = v₀² + 2aΔx",https://en.wikipedia.org/wiki/Equations_of_motion,"v^2=v_0^2+2a\\Delta x",Formula
+FORMULA_MomentOfInertia,Moment of Inertia for Point Mass,,,,,,Mechanics,"Moment of inertia — I = Σm_i·r_i²",https://en.wikipedia.org/wiki/Moment_of_inertia,"I=\\sum m_i r_i^2",Formula
+FORMULA_Buoyancy,Buoyant Force,,,,,,Mechanics,"Buoyancy — F_b = ρ_fluid·V_displaced·g",https://en.wikipedia.org/wiki/Buoyancy,"F_b=\\rho_\\text{fluid} V_\\text{displaced} g",Formula
+FORMULA_IdealGas,Ideal Gas Law (molar) ,,,,,,Thermodynamics,"Ideal gas law — PV = nRT",https://en.wikipedia.org/wiki/Ideal_gas_law,"PV=nRT",Formula
+FORMULA_IdealGasMolecular,Ideal Gas Law (molecular) ,,,,,,Thermodynamics,"Ideal gas law — PV = NkT",https://en.wikipedia.org/wiki/Ideal_gas_law,"PV=NkT",Formula
+FORMULA_FirstLaw,First Law of Thermodynamics,,,,,,Thermodynamics,"Conservation of energy — ΔU = Q - W",https://en.wikipedia.org/wiki/First_law_of_thermodynamics,"\\Delta U = Q - W",Formula
+FORMULA_EntropyClausius,Clausius Entropy,,,,,,Thermodynamics,"Entropy change — dS = dQ_rev/T",https://en.wikipedia.org/wiki/Entropy,"dS=\\frac{dQ_\\text{rev}}{T}",Formula
+FORMULA_BoltzmannEntropy,Boltzmann Entropy,,,,,,Thermodynamics,"Statistical entropy — S = k·ln Ω",https://en.wikipedia.org/wiki/Boltzmann%27s_entropy_formula,"S=k\\ln\\Omega",Formula
+FORMULA_StefanBoltzmann,Stefan-Boltzmann Law,,,,,,Thermodynamics,"Blackbody radiance — j* = σ·T⁴",https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law,"j^*=\\sigma T^4",Formula
+FORMULA_WienDisplacement,Wien's Displacement Law,,,,,,Thermodynamics,"Wien displacement — λ_max·T = b",https://en.wikipedia.org/wiki/Wien%27s_displacement_law,"\\lambda_\\text{max}T=b",Formula
+FORMULA_InternalEnergyMonatomic,Monatomic Ideal Gas Internal Energy,,,,,,Thermodynamics,"Internal energy of monatomic ideal gas — U = ³/₂NkT",https://en.wikipedia.org/wiki/Ideal_gas,"U=\\frac32 NkT",Formula
+FORMULA_RMSSpeed,RMS Speed of Ideal Gas Molecules,,,,,,Thermodynamics,"Root-mean-square speed — v_rms = √(3kT/m)",https://en.wikipedia.org/wiki/Maxwell%E2%80%93Boltzmann_distribution,"v_\\text{rms}=\\sqrt{\\frac{3kT}{m}}",Formula
+FORMULA_CarnotEfficiency,Carnot Efficiency,,,,,,Thermodynamics,"Maximum heat engine efficiency — η = 1 - T_c/T_h",https://en.wikipedia.org/wiki/Carnot_cycle,"\\eta=1-\\frac{T_c}{T_h}",Formula
+FORMULA_Adiabatic,Adiabatic Process,,,,,,Thermodynamics,"Adiabatic — PV^γ = constant",https://en.wikipedia.org/wiki/Adiabatic_process,"PV^\\gamma=\\text{constant}",Formula
+FORMULA_SpecificHeat,Specific Heat,,,,,,Thermodynamics,"Heat transfer — Q = mcΔT",https://en.wikipedia.org/wiki/Specific_heat_capacity,"Q=mc\\Delta T",Formula
+FORMULA_GaussLaw,Gauss's Law (Electric) ,,,,,,Electromagnetism,"Gauss's law — ∇·E = ρ/ε₀",https://en.wikipedia.org/wiki/Gauss%27s_law,"\\nabla\\cdot\\mathbf{E}=\\frac{\\rho}{\\varepsilon_0}",Formula
+FORMULA_GaussMag,Gauss's Law for Magnetism,,,,,,Electromagnetism,"No magnetic monopoles — ∇·B = 0",https://en.wikipedia.org/wiki/Gauss%27s_law_for_magnetism,"\\nabla\\cdot\\mathbf{B}=0",Formula
+FORMULA_Faraday,Faraday's Law of Induction,,,,,,Electromagnetism,"Faraday's law — ∇×E = -∂B/∂t",https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction,"\\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t}",Formula
+FORMULA_AmpereMaxwell,Ampère-Maxwell Law,,,,,,Electromagnetism,"Ampère-Maxwell — ∇×B = μ₀J + μ₀ε₀·∂E/∂t",https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law,"\\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}",Formula
+FORMULA_Ohm,Ohm's Law,,,,,,Electromagnetism,"Ohm's law — V = IR",https://en.wikipedia.org/wiki/Ohm%27s_law,"V=IR",Formula
+FORMULA_EMPower,Electric Power,,,,,,Electromagnetism,"Electrical power — P = IV",https://en.wikipedia.org/wiki/Electric_power,"P=IV",Formula
+FORMULA_PhotonEnergy,Photon Energy,,,,,,Quantum,"Photon energy — E = hf = hc/λ",https://en.wikipedia.org/wiki/Photon_energy,"E=hf=\\frac{hc}{\\lambda}",Formula
+FORMULA_EinsteinRelation,Einstein's Photoelectric Equation,,,,,,Quantum,"Photoelectric — hf = φ + E_kₘₐₓ",https://en.wikipedia.org/wiki/Photoelectric_effect,"hf=\\phi+E_\\text{k,max}",Formula
+FORMULA_deBroglie,de Broglie Wavelength,,,,,,Quantum,"Matter wavelength — λ = h/p",https://en.wikipedia.org/wiki/Matter_wave,"\\lambda=\\frac{h}{p}",Formula
+FORMULA_ComptonScattering,Compton Scattering,,,,,,Quantum,"Compton shift — λ' - λ = h/(m_e·c)·(1 - cosθ)",https://en.wikipedia.org/wiki/Compton_scattering,"\\lambda'-\\lambda=\\frac{h}{m_ec}(1-\\cos\\theta)",Formula
+FORMULA_WaveFreq,Wave Equation,,,,,,Waves,"Wave speed — v = fλ",https://en.wikipedia.org/wiki/Wave,"v=f\\lambda",Formula
+FORMULA_RefractiveIndex,Refractive Index,,,,,,Optics,"Index of refraction — n = c/v",https://en.wikipedia.org/wiki/Refractive_index,"n=\\frac{c}{v}",Formula
+FORMULA_Snell,Snell's Law,,,,,,Optics,"Refraction — n₁·sinθ₁ = n₂·sinθ₂",https://en.wikipedia.org/wiki/Snell%27s_law,"n_1\\sin\\theta_1=n_2\\sin\\theta_2",Formula
+FORMULA_ThinLens,Thin Lens Equation,,,,,,Optics,"Thin lens — 1/f = 1/d_o + 1/d_i",https://en.wikipedia.org/wiki/Lens,"\\frac1f=\\frac1{d_o}+\\frac1{d_i}",Formula
+FORMULA_DiffractionGrating,Diffraction Grating,,,,,,Optics,"Grating equation — d·sinθ = mλ",https://en.wikipedia.org/wiki/Diffraction_grating,"d\\sin\\theta=m\\lambda",Formula
+FORMULA_Malus,Malus's Law,,,,,,Optics,"Polarization — I = I₀·cos²θ",https://en.wikipedia.org/wiki/Polarizer,"I=I_0\\cos^2\\theta",Formula
+FORMULA_TIR,Total Internal Reflection,,,,,,Optics,"Critical angle — sinθ_c = n₂/n₁",https://en.wikipedia.org/wiki/Total_internal_reflection,"\\sin\\theta_c=\\frac{n_2}{n_1}",Formula
+FORMULA_SchrodingerTD,Time-Dependent Schrödinger Equation,,,,,,Quantum,"Time-dependent Schrödinger — iħ·∂ψ/∂t = -ħ²/2m·∇²ψ + Vψ",https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation,"i\\hbar\\frac{\\partial\\psi}{\\partial t}=-\\frac{\\hbar^2}{2m}\\nabla^2\\psi+V\\psi",Formula
+FORMULA_SchrodingerTI,Time-Independent Schrödinger Equation,,,,,,Quantum,"Time-independent Schrödinger — -ħ²/2m·∇²ψ + Vψ = Eψ",https://en.wikipedia.org/wiki/Schr%C3%B6dinger_equation,"-\\frac{\\hbar^2}{2m}\\nabla^2\\psi+V\\psi=E\\psi",Formula
+FORMULA_HeisenbergPosition,Heisenberg Position-Momentum Uncertainty,,,,,,Quantum,"Uncertainty principle — Δx·Δp ≥ ħ/2",https://en.wikipedia.org/wiki/Uncertainty_principle,"\\Delta x\\Delta p\\ge\\frac{\\hbar}{2}",Formula
+FORMULA_HeisenbergEnergy,Heisenberg Energy-Time Uncertainty,,,,,,Quantum,"Energy-time uncertainty — ΔE·Δt ≥ ħ/2",https://en.wikipedia.org/wiki/Uncertainty_principle,"\\Delta E\\Delta t\\ge\\frac{\\hbar}{2}",Formula
+FORMULA_HydrogenEnergy,Hydrogen Energy Levels,,,,,,Quantum,"Hydrogen energies — E_n = -R_y/n² = -(α²·m_e·c²)/(2n²)",https://en.wikipedia.org/wiki/Hydrogen_atom,"E_n=-\\frac{R_y}{n^2}=-\\frac{\\alpha^2 m_ec^2}{2n^2}",Formula
+FORMULA_Commutation,Canonical Commutation Relation,,,,,,Quantum,"[x, p] = iħ",https://en.wikipedia.org/wiki/Canonical_commutation_relation,"[\\hat{x},\\hat{p}]=i\\hbar",Formula
+FORMULA_EinsteinMassEnergy,Mass-Energy Equivalence,,,,,,Relativity,"E = mc²",https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence,"E=mc^2",Formula
+FORMULA_LorentzFactor,Lorentz Factor,,,,,,Relativity,"Lorentz factor — γ = 1/√(1-v²/c²)",https://en.wikipedia.org/wiki/Lorentz_factor,"\\gamma=\\frac{1}{\\sqrt{1-v^2/c^2}}",Formula
+FORMULA_LorentzTransform,Lorentz Transformation,,,,,,Relativity,"Lorentz transformation — t' = γ(t - vx/c²), x' = γ(x - vt)",https://en.wikipedia.org/wiki/Lorentz_transformation,"t'=\\gamma(t-\\frac{vx}{c^2}),\\ x'=\\gamma(x-vt)",Formula
+FORMULA_RelativisticEnergyMomentum,Relativistic Energy-Momentum Relation,,,,,,Relativity,"E² = (pc)² + (mc²)²",https://en.wikipedia.org/wiki/Energy%E2%80%93momentum_relation,"E^2=(pc)^2+(mc^2)^2",Formula
+FORMULA_RelativisticMomentum,Relativistic Momentum,,,,,,Relativity,"Relativistic momentum — p = γmv",https://en.wikipedia.org/wiki/Relativistic_mechanics,"\\mathbf{p}=\\gamma m\\mathbf{v}",Formula
+FORMULA_TimeDilation,Time Dilation,,,,,,Relativity,"Δt' = γ·Δt (moving clock runs slow)",https://en.wikipedia.org/wiki/Time_dilation,"\\Delta t'=\\gamma\\Delta t",Formula
+FORMULA_LengthContraction,Length Contraction,,,,,,Relativity,"L' = L/γ (moving length contracts)",https://en.wikipedia.org/wiki/Length_contraction,"L'=\\frac{L}{\\gamma}",Formula
+FORMULA_EFE,Einsten Field Equations,,,,,,Relativity,"Einstein field equations — G_μν + Λg_μν = (8πG/c⁴)·T_μν",https://en.wikipedia.org/wiki/Einstein_field_equations,"G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=\\frac{8\\pi G}{c^4}T_{\\mu\\nu}",Formula
+FORMULA_Schwarzschild,Schwarzschild Metric,,,,,,Relativity,"Schwarzschild metric (spherical mass M)",https://en.wikipedia.org/wiki/Schwarzschild_metric,"ds^2=-(1-\\frac{2GM}{rc^2})c^2dt^2+(1-\\frac{2GM}{rc^2})^{-1}dr^2+r^2d\\Omega^2",Formula
+FORMULA_SchwarzschildRadius,Schwarzschild Radius,,,,,,Relativity,"r_s = 2GM/c²",https://en.wikipedia.org/wiki/Schwarzschild_radius,"r_s=\\frac{2GM}{c^2}",Formula
+FORMULA_GravitationalRedshift,Gravitational Redshift,,,,,,Relativity,"z = GM/(R·c²) (approximate)",https://en.wikipedia.org/wiki/Gravitational_redshift,"z=\\frac{GM}{Rc^2}",Formula
+FORMULA_Friedmann1,First Friedmann Equation,,,,,,Cosmology,"Friedmann equation — H² = (8πG/3)ρ - kc²/a² + Λc²/3",https://en.wikipedia.org/wiki/Friedmann_equations,"H^2=\\frac{8\\pi G}{3}\\rho-\\frac{kc^2}{a^2}+\\frac{\\Lambda c^2}{3}",Formula
+FORMULA_Friedmann2,Second Friedmann Equation (Acceleration),,,,,,Cosmology,"Acceleration equation — ä/a = -(4πG/3)(ρ+3p/c²) + Λc²/3",https://en.wikipedia.org/wiki/Friedmann_equations,"\\frac{\\ddot a}{a}=-\\frac{4\\pi G}{3}(\\rho+\\frac{3p}{c^2})+\\frac{\\Lambda c^2}{3}",Formula
+FORMULA_CriticalDensity,Critical Density of the Universe,,,,,,Cosmology,"ρ_crit = 3H₀²/(8πG)",https://en.wikipedia.org/wiki/Friedmann_equations,"\\rho_\\text{crit}=\\frac{3H_0^2}{8\\pi G}",Formula
+FORMULA_RunningCoupling,Strong Coupling Running,,,,,,Particle,"Running coupling — α_s(Q²) = 4π/(β₀·ln(Q²/Λ²_QCD))",https://en.wikipedia.org/wiki/Running_coupling,"\\alpha_s(Q^2)=\\frac{4\\pi}{\\beta_0\\ln(Q^2/\\Lambda_\\text{QCD}^2)}",Formula
+FORMULA_PauliExclusion,Pauli Exclusion Principle,,,,,,Quantum,"Pauli principle — no two fermions share all quantum numbers",https://en.wikipedia.org/wiki/Pauli_exclusion_principle,,"Formula"
+FORMULA_QuantumHarmonicOscillator,Quantum Harmonic Oscillator Energy Levels,,,,,,Quantum,"Harmonic oscillator — E_n = ħω(n + ½)",https://en.wikipedia.org/wiki/Quantum_harmonic_oscillator,"E_n=\\hbar\\omega(n+\\frac12)",Formula
+FORMULA_DiracEquation,Dirac Equation,,,,,,Quantum,"Relativistic quantum — (iγᵘ∂ᵘ - m/ħ)ψ = 0",https://en.wikipedia.org/wiki/Dirac_equation,"(i\\gamma^\\mu\\partial_\\mu-\\frac{m}{\\hbar})\\psi=0",Formula
+FORMULA_AlphaDef,Definition of α from other constants,,,,,,General,"Fine-structure constant — α = e²/(4πε₀·ħc)",https://en.wikipedia.org/wiki/Fine-structure_constant,"\\alpha=\\frac{e^2}{4\\pi\\varepsilon_0\\hbar c}",Formula
+FORMULA_BohrRadiusDef,Bohr Radius Derivation,,,,,,Atomic,"Bohr radius — a₀ = 4πε₀·ħ²/(m_e·e²)",https://en.wikipedia.org/wiki/Bohr_radius,"a_0=\\frac{4\\pi\\varepsilon_0\\hbar^2}{m_\\text{e}e^2}",Formula
+FORMULA_BohrRadiusAlpha,Bohr Radius in α form,,,,,,Atomic,"Bohr radius from α — a₀ = ħ/(α·m_e·c)",https://en.wikipedia.org/wiki/Bohr_radius,"a_0=\\frac{\\hbar}{\\alpha m_\\text{e}c}",Formula
+FORMULA_RydbergConstantDef,Rydberg Constant Definition,,,,,,Atomic,"Rydberg constant — R_∞ = m_e·e⁴/(8ε₀²·h³·c)",https://en.wikipedia.org/wiki/Rydberg_constant,"R_\\infty=\\frac{m_\\text{e}e^4}{8\\varepsilon_0^2h^3c}",Formula
+FORMULA_RydbergConstantAlpha,Rydberg Constant in α form,,,,,,Atomic,"Rydberg constant — R_∞ = α²·m_e·c/(2h)",https://en.wikipedia.org/wiki/Rydberg_constant,"R_\\infty=\\frac{\\alpha^2 m_\\text{e}c}{2h}",Formula
+FORMULA_RydbergEnergyDef,Rydberg Energy from R∞,,,,,,Atomic,"Rydberg energy — R_y = h·c·R_∞",https://en.wikipedia.org/wiki/Rydberg_constant,"R_y=hcR_\\infty",Formula
+FORMULA_RydbergEnergyAlpha,Rydberg Energy from α,,,,,,Atomic,"Rydberg energy — R_y = α²·m_e·c²/2",https://en.wikipedia.org/wiki/Rydberg_constant,"R_y=\\frac12\\alpha^2 m_\\text{e}c^2",Formula
+FORMULA_ComptonWavelengthDef,Electron Compton Wavelength,,,,,,Atomic,"Compton wavelength — λ_C = h/(m_e·c)",https://en.wikipedia.org/wiki/Compton_wavelength,"\\lambda_\\text{C}=\\frac{h}{m_\\text{e}c}",Formula
+FORMULA_ComptonWavelengthReduced,Reduced Compton Wavelength,,,,,,Atomic,"Reduced Compton wavelength — ƛ_C = ħ/(m_e·c) = a₀·α",https://en.wikipedia.org/wiki/Compton_wavelength,"\\displaystyle\\not\\lambda_\\text{C}=\\frac{\\hbar}{m_\\text{e}c}=a_0\\alpha",Formula
+FORMULA_ClassicalElectronRadius,Classical Electron Radius,,,,,,Atomic,"Classical electron radius — r_e = e²/(4πε₀·m_e·c²)",https://en.wikipedia.org/wiki/Classical_electron_radius,"r_\\text{e}=\\frac{e^2}{4\\pi\\varepsilon_0 m_\\text{e}c^2}",Formula
+FORMULA_BohrMagnetonDef,Bohr Magneton,,,,,,Atomic,"Bohr magneton — μ_B = e·ħ/(2m_e)",https://en.wikipedia.org/wiki/Bohr_magneton,"\\mu_\\text{B}=\\frac{e\\hbar}{2m_\\text{e}}",Formula
+FORMULA_NuclearMagnetonDef,Nuclear Magneton,,,,,,Atomic,"Nuclear magneton — μ_N = e·ħ/(2m_p)",https://en.wikipedia.org/wiki/Nuclear_magneton,"\\mu_\\text{N}=\\frac{e\\hbar}{2m_\\text{p}}",Formula
+FORMULA_StefanBoltzmannConstDef,Stefan-Boltzmann Constant Derivation,,,,,,Thermodynamics,"σ = 2π⁵·k⁴/(15h³·c²)",https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_constant,"\\sigma=\\frac{2\\pi^5k^4}{15h^3c^2}",Formula
+FORMULA_MolarGasConstantDef,Molar Gas Constant Derivation,,,,,,Thermodynamics,"R = N_A·k",https://en.wikipedia.org/wiki/Gas_constant,"R=N_\\text{A}k",Formula
+FORMULA_FaradayConstantDef,Faraday Constant Derivation,,,,,,Electromagnetism,"F = N_A·e",https://en.wikipedia.org/wiki/Faraday_constant,"F=N_\\text{A}e",Formula
+FORMULA_ElectricFieldEnergyDensity,Electric Field Energy Density,,,,,,Electromagnetism,"Electrostatic energy density — u = ½ε₀E²",https://en.wikipedia.org/wiki/Energy_density,"u=\\frac12\\varepsilon_0E^2",Formula
+FORMULA_MagneticFieldEnergyDensity,Magnetic Field Energy Density,,,,,,Electromagnetism,"Magnetostatic energy density — u = ½B²/μ₀",https://en.wikipedia.org/wiki/Energy_density,"u=\\frac12\\frac{B^2}{\\mu_0}",Formula
+FORMULA_HartreeEnergyDef,Hartree Energy,,,,,,Atomic,"Hartree — E_h = 2·R_y = α²·m_e·c²",https://en.wikipedia.org/wiki/Hartree,"E_\\text{h}=2R_y=\\alpha^2 m_\\text{e}c^2",Formula
+FORMULA_C1RadiationConst,c₁ Derivation,,,,,,Quantum,"First radiation constant — c₁ = 2πhc²",https://en.wikipedia.org/wiki/Planck%27s_law,"c_1=2\\pi hc^2",Formula
+FORMULA_C2RadiationConst,c₂ Derivation,,,,,,Quantum,"Second radiation constant — c₂ = hc/k",https://en.wikipedia.org/wiki/Planck%27s_law,"c_2=\\frac{hc}{k}",Formula
+FORMULA_WeakMassRelation,Weak Boson Mass Relation,,,,,,Particle,"W and Z masses — cosθ_W = m_W/m_Z",https://en.wikipedia.org/wiki/Weinberg_angle,"\\cos\\theta_\\text{W}=\\frac{m_\\text{W}}{m_\\text{Z}}",Formula
+FORMULA_PlanckMassDef,Planck Mass Derivation,,,,,,General,"Planck mass — m_P = √(ħc/G)",https://en.wikipedia.org/wiki/Planck_units,"m_\\text{P}=\\sqrt{\\frac{\\hbar c}{G}}",Formula
+FORMULA_PlanckLengthDef,Planck Length Derivation,,,,,,General,"Planck length — l_P = √(ħG/c³)",https://en.wikipedia.org/wiki/Planck_units,"l_\\text{P}=\\sqrt{\\frac{\\hbar G}{c^3}}",Formula
+FORMULA_PlanckTimeDef,Planck Time Derivation,,,,,,General,"Planck time — t_P = √(ħG/c⁵)",https://en.wikipedia.org/wiki/Planck_units,"t_\\text{P}=\\sqrt{\\frac{\\hbar G}{c^5}}",Formula
+FORMULA_PlanckTempDef,Planck Temperature Derivation,,,,,,General,"Planck temperature — T_P = m_P·c²/k",https://en.wikipedia.org/wiki/Planck_units,"T_\\text{P}=\\frac{m_\\text{P}c^2}{k}",Formula
+FORMULA_PlanckEnergyDef,Planck Energy Derivation,,,,,,General,"Planck energy — E_P = √(ħc⁵/G) = m_P·c²",https://en.wikipedia.org/wiki/Planck_units,"E_\\text{P}=\\sqrt{\\frac{\\hbar c^5}{G}}=m_\\text{P}c^2",Formula
+FORMULA_JosephsonConstDef,Josephson Constant Derivation,,,,,,Electromagnetism,"Josephson constant — K_J = 2e/h",https://en.wikipedia.org/wiki/Josephson_effect,"K_\\text{J}=\\frac{2e}{h}",Formula
+FORMULA_vonKlitzingConstDef,von Klitzing Constant Derivation,,,,,,Electromagnetism,"von Klitzing constant — R_K = h/e²",https://en.wikipedia.org/wiki/Quantum_Hall_effect,"R_\\text{K}=\\frac{h}{e^2}",Formula
+FORMULA_PhotonMomentum,Photon Momentum,,,,,,Quantum,"Photon momentum — p = h/λ = E/c",https://en.wikipedia.org/wiki/Photon,"p=\\frac{h}{\\lambda}=\\frac{E}{c}",Formula
+FORMULA_RayleighJeans,Rayleigh-Jeans Law,,,,,,Thermodynamics,"Classical blackbody — u(ν,T) = 8πν²kT/c³",https://en.wikipedia.org/wiki/Rayleigh%E2%80%93Jeans_law,"u(\\nu,T)=\\frac{8\\pi\\nu^2kT}{c^3}",Formula
+FORMULA_PlanckLaw,Planck's Law (Blackbody),,,,,,Quantum,"Planck law — u(ν,T) = 8πhν³/(c³·(e^(hν/kT)-1))",https://en.wikipedia.org/wiki/Planck%27s_law,"u(\\nu,T)=\\frac{8\\pi h\\nu^3}{c^3}\\frac{1}{e^{h\\nu/(kT)}-1}",Formula
+FORMULA_MaxwellBoltzmann,Maxwell-Boltzmann Distribution,,,,,,Thermodynamics,"Speed distribution — f(v) = (m/(2πkT))^(3/2)·4πv²·exp(-mv²/(2kT))",https://en.wikipedia.org/wiki/Maxwell%E2%80%93Boltzmann_distribution,"f(v)=(\\frac{m}{2\\pi kT})^{3/2}4\\pi v^2\\exp(-\\frac{mv^2}{2kT})",Formula
+FORMULA_MaxwellEqs,Maxwell's Equations (Differential Form),,,,,,Electromagnetism,"Complete Maxwell's equations — microscopic form",https://en.wikipedia.org/wiki/Maxwell%27s_equations,"\\nabla\\cdot\\mathbf{E}=\\frac{\\rho}{\\varepsilon_0},\\ \\nabla\\cdot\\mathbf{B}=0,\\ \\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t},\\ \\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}",Formula
+FORMULA_BohrOrbit,Bohr Quantization Condition,,,,,,Atomic,"Angular momentum quantization — mvr = nħ",https://en.wikipedia.org/wiki/Bohr_model,"mvr=n\\hbar",Formula
+FORMULA_Ritz,Ritz Combination Principle,,,,,,Atomic,"Spectral lines — 1/λ = R_∞(1/n² - 1/m²)",https://en.wikipedia.org/wiki/Rydberg_formula,"\\frac1\\lambda=R_\\infty(\\frac1{n^2}-\\frac1{m^2})",Formula
+FORMULA_DopplerEffect,Relativistic Doppler Effect,,,,,,Relativity,"Relativistic Doppler — f_obs/f_src = √((1-β)/(1+β))",https://en.wikipedia.org/wiki/Relativistic_Doppler_effect,"\\frac{f_\\text{obs}}{f_\\text{src}}=\\sqrt{\\frac{1-\\beta}{1+\\beta}}",Formula
+FORMULA_RedshiftParameter,Cosmological Redshift,,,,,,Cosmology,"Redshift — 1+z = a(t₀)/a(t)",https://en.wikipedia.org/wiki/Redshift,"1+z=\\frac{a(t_0)}{a(t)}",Formula
+FORMULA_LuminosityDistance,Luminosity Distance,,,,,,Cosmology,"d_L = √(L/(4πF))",https://en.wikipedia.org/wiki/Distance_measures_(cosmology),"d_\\text{L}=\\sqrt{\\frac{L}{4\\pi F}}",Formula
+FORMULA_AngularDiameterDistance,Angular Diameter Distance,,,,,,Cosmology,"d_A = d_L/(1+z)²",https://en.wikipedia.org/wiki/Angular_diameter_distance,"d_\\text{A}=\\frac{d_\\text{L}}{(1+z)^2}",Formula
+FORMULA_SahaEquation,Saha Ionization Equation,,,,,,Astrophysics,"Saha equation — n_i+₁·n_e/n_i = (2/λ³)·(g_i+₁/g_i)·exp(-χ_i/(kT))",https://en.wikipedia.org/wiki/Saha_ionization_equation,"\\frac{n_{i+1}n_\\text{e}}{n_i}=\\frac{2}{\\lambda^3}\\frac{g_{i+1}}{g_i}e^{-\\chi_i/(kT)}",Formula
+FORMULA_MagnusForce,Magnus Effect,,,,,,Mechanics,"Magnus force — F_M = C_L·ρ·A·v²/2 (lift on spinning sphere)",https://en.wikipedia.org/wiki/Magnus_effect,"F_\\text{M}=\\frac12C_\\text{L}\\rho Av^2",Formula
+FORMULA_CentripetalForce,Centripetal Force,,,,,,Mechanics,"F_c = m·v²/r = m·ω²·r",https://en.wikipedia.org/wiki/Centripetal_force,"F_c=m\\frac{v^2}{r}=m\\omega^2r",Formula
+FORMULA_Kepler3,Kepler's Third Law,,,,,,Mechanics,"T² = 4π²·a³/(G·M) (for a ≫ M)",https://en.wikipedia.org/wiki/Kepler%27s_laws_of_planetary_motion,"T^2=\\frac{4\\pi^2 a^3}{GM}",Formula
+FORMULA_FluidContinuity,Continuity Equation (Fluids),,,,,,Mechanics,"Mass conservation — A₁v₁ = A₂v₂",https://en.wikipedia.org/wiki/Continuity_equation,"A_1v_1=A_2v_2",Formula
+FORMULA_Bernoulli,Bernoulli's Equation,,,,,,Mechanics,"Fluid energy — P + ½ρv² + ρgh = constant",https://en.wikipedia.org/wiki/Bernoulli%27s_principle,"P+\\frac12\\rho v^2+\\rho gh=\\text{constant}",Formula
+FORMULA_WaveSpeed,General Wave Speed,,,,,,Waves,"Wave speed on a string — v = √(T/μ)",https://en.wikipedia.org/wiki/Wave,"v=\\sqrt{\\frac{T}{\\mu}}",Formula
+FORMULA_DoubleSlit,Double-Slit Interference Maxima,,,,,,Optics,"Maxima — d·sinθ = mλ",https://en.wikipedia.org/wiki/Double-slit_experiment,"d\\sin\\theta=m\\lambda",Formula
+FORMULA_GibbsFreeEnergy,Gibbs Free Energy,,,,,,Thermodynamics,"G = H - TS",https://en.wikipedia.org/wiki/Gibbs_free_energy,"G=H-TS",Formula
+FORMULA_Enthalpy,Enthalpy Definition,,,,,,Thermodynamics,"H = U + PV",https://en.wikipedia.org/wiki/Enthalpy,"H=U+PV",Formula
+FORMULA_PoyntingVector,Poynting Vector,,,,,,Electromagnetism,"EM energy flux — S = E × H = E×B/μ₀",https://en.wikipedia.org/wiki/Poynting_vector,"\\mathbf{S}=\\mathbf{E}\\times\\mathbf{H}=\\frac{\\mathbf{E}\\times\\mathbf{B}}{\\mu_0}",Formula
